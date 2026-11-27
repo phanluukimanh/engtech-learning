@@ -1,0 +1,10 @@
+{
+  "name": "engtech-learning-fullstack",
+  "private": true,
+  "version": "1.0.0",
+  "description": "EngTech Learning - Fullstack Deployment Wrapper (Client + Server)",
+  "scripts": {
+    "build": "npm --prefix client install --include=dev && npm --prefix client run build && npm --prefix server install",
+    "start": "npm --prefix server start"
+  }
+}

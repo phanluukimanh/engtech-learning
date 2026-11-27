@@ -1,0 +1,836 @@
+{
+  "KHOAHOC": [
+    {
+      "makhoahoc": "KH-ENG",
+      "tenkhoahoc": "Tiếng Anh TOEIC 2 kỹ năng (Nghe – Đọc)",
+      "hedaotao": "TIENG_ANH_2KN",
+      "mota": "Khóa học luyện thi TOEIC 2 kỹ năng Listening & Reading, bên trong chia thành 02 giai đoạn theo 02 mốc điểm mục tiêu đầu ra: TOEIC 450+ (24 buổi) và TOEIC 650+ (30 buổi).",
+      "trangthai": "Đang mở"
+    },
+    {
+      "makhoahoc": "KH-THCB",
+      "tenkhoahoc": "Tin học Văn phòng Chuẩn (Word – Excel – PowerPoint)",
+      "hedaotao": "TIN_HOC_VP",
+      "mota": "Khóa học rèn luyện kỹ năng soạn thảo văn bản hành chính Word, xử lý bảng tính Excel và thiết kế trình chiếu PowerPoint thực hành 100% trên Phòng Máy tính (18 buổi).",
+      "trangthai": "Đang mở"
+    }
+  ],
+  "GIAIDOAN_LOTRINH": [
+    {
+      "magiaidoan": "GD-ENG-450",
+      "makhoahoc": "KH-ENG",
+      "tenlotrinh": "Giai đoạn 1: Luyện thi TOEIC Mốc 450+ (Nghe – Đọc nền tảng)",
+      "loai_phanhe": "GIAI_DOAN",
+      "thutu": 1,
+      "mucdiem_muctieu": "TOEIC 450+",
+      "sobuoi": 24,
+      "trangthai": "Đang áp dụng"
+    },
+    {
+      "magiaidoan": "GD-ENG-650",
+      "makhoahoc": "KH-ENG",
+      "tenlotrinh": "Giai đoạn 2: Luyện thi TOEIC Mốc 650+ (Nghe – Đọc nâng cao)",
+      "loai_phanhe": "GIAI_DOAN",
+      "thutu": 2,
+      "mucdiem_muctieu": "TOEIC 650+",
+      "sobuoi": 30,
+      "trangthai": "Đang áp dụng"
+    },
+    {
+      "magiaidoan": "LT-THCB",
+      "makhoahoc": "KH-THCB",
+      "tenlotrinh": "Lộ trình chuẩn: Tin học Văn phòng Word – Excel – PowerPoint",
+      "loai_phanhe": "LO_TRINH_CHUAN",
+      "thutu": 1,
+      "mucdiem_muctieu": null,
+      "sobuoi": 18,
+      "trangthai": "Đang áp dụng"
+    }
+  ],
+  "KHUNG_BAIHOC": [
+    {
+      "makhung": "KBH-ENG450-01",
+      "magiaidoan": "GD-ENG-450",
+      "buoithu": 1,
+      "tenbaihoc": "Listening Part 1: Mô tả tranh người & vật (Photographs)",
+      "kynang_trongtam": "Listening",
+      "tomtat_noidung": "Chiến thuật nhận diện động từ hành động, giới từ chỉ vị trí và tránh bẫy chủ ngữ trong TOEIC Part 1."
+    },
+    {
+      "makhung": "KBH-ENG450-02",
+      "magiaidoan": "GD-ENG-450",
+      "buoithu": 2,
+      "tenbaihoc": "Reading Part 5: Từ loại & Cấu trúc câu cơ bản (Incomplete Sentences)",
+      "kynang_trongtam": "Reading",
+      "tomtat_noidung": "Phân biệt vị trí Danh từ, Động từ, Tính từ, Trạng từ và các hậu tố nhận biết nhanh."
+    },
+    {
+      "makhung": "KBH-ENG450-03",
+      "magiaidoan": "GD-ENG-450",
+      "buoithu": 3,
+      "tenbaihoc": "Listening Part 2: Câu hỏi Wh-Questions & Bẫy từ đồng âm",
+      "kynang_trongtam": "Listening",
+      "tomtat_noidung": "Kỹ thuật bắt từ khóa đầu câu (Who, Where, When, Why, How) và nhận diện bẫy từ đồng âm / gần âm."
+    },
+    {
+      "makhung": "KBH-ENG450-04",
+      "magiaidoan": "GD-ENG-450",
+      "buoithu": 4,
+      "tenbaihoc": "Reading Part 5 & 6: Thì động từ & Sự hòa hợp Chủ ngữ – Động từ",
+      "kynang_trongtam": "Reading",
+      "tomtat_noidung": "Hệ thống 6 thì trọng tâm trong TOEIC và quy tắc chia động từ theo chủ ngữ số ít/số nhiều."
+    },
+    {
+      "makhung": "KBH-ENG650-01",
+      "magiaidoan": "GD-ENG-650",
+      "buoithu": 1,
+      "tenbaihoc": "Listening Part 3: Hội thoại ngắn & Kỹ thuật Paraphrasing",
+      "kynang_trongtam": "Listening",
+      "tomtat_noidung": "Kỹ năng đọc trước câu hỏi (Previewing) và bắt từ đồng nghĩa trong đoạn hội thoại 2-3 người."
+    },
+    {
+      "makhung": "KBH-ENG650-02",
+      "magiaidoan": "GD-ENG-650",
+      "buoithu": 2,
+      "tenbaihoc": "Reading Part 7: Đọc hiểu đoạn đơn (Single Passages – Email & Memo)",
+      "kynang_trongtam": "Reading",
+      "tomtat_noidung": "Chiến thuật Skimming & Scanning tìm thông tin chi tiết và suy luận mục đích văn bản."
+    },
+    {
+      "makhung": "KBH-ENG650-03",
+      "magiaidoan": "GD-ENG-650",
+      "buoithu": 3,
+      "tenbaihoc": "Listening Part 4: Bài nói ngắn (Short Talks – Announcements & Voicemails)",
+      "kynang_trongtam": "Listening",
+      "tomtat_noidung": "Xử lý câu hỏi suy luận người nói/người nghe và câu hỏi gắn bảng biểu (Graphic Questions)."
+    },
+    {
+      "makhung": "KBH-THCB-01",
+      "magiaidoan": "LT-THCB",
+      "buoithu": 1,
+      "tenbaihoc": "Microsoft Word: Định dạng văn bản hành chính & Thiết lập Tab, Styles",
+      "kynang_trongtam": "Word",
+      "tomtat_noidung": "Chuẩn hóa trang in A4, căn lề Nghị định 30, tạo mục lục tự động bằng Heading Styles."
+    },
+    {
+      "makhung": "KBH-THCB-02",
+      "magiaidoan": "LT-THCB",
+      "buoithu": 2,
+      "tenbaihoc": "Microsoft Excel: Nhập liệu chuẩn & Các hàm thống kê IF, SUMIFS, COUNTIFS",
+      "kynang_trongtam": "Excel",
+      "tomtat_noidung": "Quy tắc địa chỉ tương đối/tuyệt đối ($A$1) và ứng dụng hàm thống kê có điều kiện."
+    },
+    {
+      "makhung": "KBH-THCB-03",
+      "magiaidoan": "LT-THCB",
+      "buoithu": 3,
+      "tenbaihoc": "Microsoft Excel: Hàm dò tìm VLOOKUP, HLOOKUP, INDEX – MATCH",
+      "kynang_trongtam": "Excel",
+      "tomtat_noidung": "Kết hợp VLOOKUP với LEFT/RIGHT/MID, xử lý lỗi #N/A và dò tìm 2 chiều với INDEX-MATCH."
+    },
+    {
+      "makhung": "KBH-THCB-04",
+      "magiaidoan": "LT-THCB",
+      "buoithu": 4,
+      "tenbaihoc": "Microsoft PowerPoint: Thiết kế Slide Master, Hiệu ứng & Trình chiếu chuyên nghiệp",
+      "kynang_trongtam": "PowerPoint",
+      "tomtat_noidung": "Xây dựng bố cục đồng nhất bằng Slide Master, chèn biểu đồ và hiệu ứng chuyển cảnh tinh gọn."
+    }
+  ],
+  "PHONGHOC": [
+    {
+      "maphong": "P101",
+      "tenphong": "Phòng Lý thuyết 101 (Tầng 1)",
+      "loaiphong": "PHONG_LT",
+      "succhua": 25,
+      "trangthai": "Hoạt động"
+    },
+    {
+      "maphong": "P102",
+      "tenphong": "Phòng Lý thuyết 102 (Tầng 1)",
+      "loaiphong": "PHONG_LT",
+      "succhua": 25,
+      "trangthai": "Hoạt động"
+    },
+    {
+      "maphong": "PM201",
+      "tenphong": "Phòng Thực hành Máy tính 201 (Tầng 2)",
+      "loaiphong": "PHONG_MAY",
+      "succhua": 25,
+      "trangthai": "Hoạt động"
+    },
+    {
+      "maphong": "PM202",
+      "tenphong": "Phòng Thực hành Máy tính 202 (Tầng 2)",
+      "loaiphong": "PHONG_MAY",
+      "succhua": 25,
+      "trangthai": "Hoạt động"
+    }
+  ],
+  "CAHOC": [
+    {
+      "macahoc": "CA-246-CHIEU",
+      "tencahoc": "Ca Chiều Thứ 2-4-6 (14:00–16:00)",
+      "cacthu": "2-4-6",
+      "khunggio": "14:00–16:00",
+      "sobuoi_tuan": 3
+    },
+    {
+      "macahoc": "CA-246-SANG",
+      "tencahoc": "Ca Sáng Thứ 2-4-6 (08:00–10:00)",
+      "cacthu": "2-4-6",
+      "khunggio": "08:00–10:00",
+      "sobuoi_tuan": 3
+    },
+    {
+      "macahoc": "CA-246-TOI",
+      "tencahoc": "Ca Tối Thứ 2-4-6 (18:00–20:00)",
+      "cacthu": "2-4-6",
+      "khunggio": "18:00–20:00",
+      "sobuoi_tuan": 3
+    },
+    {
+      "macahoc": "CA-357-SANG",
+      "tencahoc": "Ca Sáng Thứ 3-5-7 (08:00–10:00)",
+      "cacthu": "3-5-7",
+      "khunggio": "08:00–10:00",
+      "sobuoi_tuan": 3
+    },
+    {
+      "macahoc": "CA-357-TOI",
+      "tencahoc": "Ca Tối Thứ 3-5-7 (18:00–20:00)",
+      "cacthu": "3-5-7",
+      "khunggio": "18:00–20:00",
+      "sobuoi_tuan": 3
+    }
+  ],
+  "NGUOIDUNG": [
+    {
+      "mand": "ND-ADMIN",
+      "tendangnhap": "admin",
+      "matkhau_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "vaitro": "QUAN_TRI",
+      "trangthai": "Hoạt động"
+    },
+    {
+      "mand": "ND-GV001",
+      "tendangnhap": "gv.hung",
+      "matkhau_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "vaitro": "GIANG_VIEN",
+      "trangthai": "Hoạt động"
+    },
+    {
+      "mand": "ND-GV002",
+      "tendangnhap": "gv.thao",
+      "matkhau_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "vaitro": "GIANG_VIEN",
+      "trangthai": "Hoạt động"
+    },
+    {
+      "mand": "ND-GV003",
+      "tendangnhap": "gv.tuan",
+      "matkhau_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "vaitro": "GIANG_VIEN",
+      "trangthai": "Hoạt động"
+    },
+    {
+      "mand": "ND-GVU01",
+      "tendangnhap": "giaovu.mai",
+      "matkhau_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "vaitro": "GIAO_VU",
+      "trangthai": "Hoạt động"
+    },
+    {
+      "mand": "ND-GVU02",
+      "tendangnhap": "giaovu.lan",
+      "matkhau_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "vaitro": "GIAO_VU",
+      "trangthai": "Hoạt động"
+    },
+    {
+      "mand": "ND-HV001",
+      "tendangnhap": "hv.minhanh",
+      "matkhau_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "vaitro": "HOC_VIEN",
+      "trangthai": "Hoạt động"
+    },
+    {
+      "mand": "ND-HV002",
+      "tendangnhap": "hv.quockhanh",
+      "matkhau_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "vaitro": "HOC_VIEN",
+      "trangthai": "Hoạt động"
+    },
+    {
+      "mand": "ND-HV003",
+      "tendangnhap": "hv.minhkhoi",
+      "matkhau_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "vaitro": "HOC_VIEN",
+      "trangthai": "Hoạt động"
+    },
+    {
+      "mand": "ND-HV004",
+      "tendangnhap": "hv.baongoc",
+      "matkhau_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "vaitro": "HOC_VIEN",
+      "trangthai": "Hoạt động"
+    },
+    {
+      "mand": "ND-HV015",
+      "tendangnhap": "hv.hoangnam",
+      "matkhau_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "vaitro": "HOC_VIEN",
+      "trangthai": "Hoạt động"
+    },
+    {
+      "mand": "ND-HV016",
+      "tendangnhap": "hv.thanhha",
+      "matkhau_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "vaitro": "HOC_VIEN",
+      "trangthai": "Hoạt động"
+    }
+  ],
+  "GIANGVIEN": [
+    {
+      "magv": "GV001",
+      "mand": "ND-GV001",
+      "hoten": "ThS. Nguyễn Văn Hùng",
+      "ngaysinh": "1990-05-14",
+      "gioitinh": "Nam",
+      "sodienthoai": "0908112233",
+      "email": "hung.nv@trungtam.edu.vn",
+      "chuyenmon": "TIENG_ANH",
+      "bangcap": "Thạc sĩ TESOL, Chứng chỉ TOEIC 965/990",
+      "trangthai": "Đang dạy"
+    },
+    {
+      "magv": "GV002",
+      "mand": "ND-GV002",
+      "hoten": "Cô Lê Thị Thanh Thảo",
+      "ngaysinh": "1993-08-20",
+      "gioitinh": "Nữ",
+      "sodienthoai": "0909334455",
+      "email": "thao.ltt@trungtam.edu.vn",
+      "chuyenmon": "TIENG_ANH",
+      "bangcap": "Cử nhân Sư phạm Anh, Chứng chỉ TOEIC 950/990",
+      "trangthai": "Đang dạy"
+    },
+    {
+      "magv": "GV003",
+      "mand": "ND-GV003",
+      "hoten": "ThS. Trần Minh Tuấn",
+      "ngaysinh": "1991-11-02",
+      "gioitinh": "Nam",
+      "sodienthoai": "0918556677",
+      "email": "tuan.tm@trungtam.edu.vn",
+      "chuyenmon": "TIN_HOC",
+      "bangcap": "Thạc sĩ CNTT, Chứng chỉ MOS Master (Word, Excel, PowerPoint)",
+      "trangthai": "Đang dạy"
+    }
+  ],
+  "NHANVIEN_GIAOVU": [
+    {
+      "manv_giaovu": "NV01",
+      "mand": "ND-GVU01",
+      "hoten": "Cô Trần Thị Mai",
+      "sodienthoai": "0903889900",
+      "email": "mai.tt@trungtam.edu.vn",
+      "trangthai": "Đang làm việc"
+    },
+    {
+      "manv_giaovu": "NV02",
+      "mand": "ND-GVU02",
+      "hoten": "Cô Phạm Ngọc Lan",
+      "sodienthoai": "0903776655",
+      "email": "lan.pn@trungtam.edu.vn",
+      "trangthai": "Đang làm việc"
+    }
+  ],
+  "HOCVIEN": [
+    {
+      "mahv": "HV001",
+      "mand": "ND-HV001",
+      "hoten": "Trần Ngọc Minh Anh",
+      "ngaysinh": "2004-03-18",
+      "gioitinh": "Nữ",
+      "sodienthoai": "0938112233",
+      "email": "minhanh.tran@gmail.com",
+      "diachi": "Nguyễn Thị Minh Khai, Quận 1, TP.HCM",
+      "ngaytao": "2026-09-01"
+    },
+    {
+      "mahv": "HV002",
+      "mand": "ND-HV002",
+      "hoten": "Phạm Quốc Khánh",
+      "ngaysinh": "2004-07-22",
+      "gioitinh": "Nam",
+      "sodienthoai": "0938223344",
+      "email": "quockhanh.pham@gmail.com",
+      "diachi": "Lê Văn Sỹ, Quận 3, TP.HCM",
+      "ngaytao": "2026-09-01"
+    },
+    {
+      "mahv": "HV003",
+      "mand": "ND-HV003",
+      "hoten": "Đỗ Minh Khôi",
+      "ngaysinh": "2004-02-14",
+      "gioitinh": "Nam",
+      "sodienthoai": "0938556677",
+      "email": "minhkhoi.do@gmail.com",
+      "diachi": "Điện Biên Phủ, Bình Thạnh, TP.HCM",
+      "ngaytao": "2026-10-15"
+    },
+    {
+      "mahv": "HV004",
+      "mand": "ND-HV004",
+      "hoten": "Võ Thị Bảo Ngọc",
+      "ngaysinh": "2004-09-25",
+      "gioitinh": "Nữ",
+      "sodienthoai": "0938667788",
+      "email": "baongoc.vo@gmail.com",
+      "diachi": "Nguyễn Văn Cừ, Quận 5, TP.HCM",
+      "ngaytao": "2026-10-16"
+    },
+    {
+      "mahv": "HV015",
+      "mand": "ND-HV015",
+      "hoten": "Lê Hoàng Nam",
+      "ngaysinh": "2004-10-12",
+      "gioitinh": "Nam",
+      "sodienthoai": "0912345678",
+      "email": "hoangnam.le@gmail.com",
+      "diachi": "Nguyễn Thị Thập, Quận 7, TP.HCM",
+      "ngaytao": "2026-10-01"
+    },
+    {
+      "mahv": "HV016",
+      "mand": "ND-HV016",
+      "hoten": "Nguyễn Thị Thanh Hà",
+      "ngaysinh": "2004-06-05",
+      "gioitinh": "Nữ",
+      "sodienthoai": "0977112233",
+      "email": "thanhha.nt@gmail.com",
+      "diachi": "Phạm Hùng, Bình Chánh, TP.HCM",
+      "ngaytao": "2026-10-02"
+    }
+  ],
+  "LOPHOC": [
+    {
+      "malop": "LOP-ENG-01",
+      "tenlop": "Lớp TOEIC 450+ Khóa 01 (Tối 2-4-6)",
+      "magiaidoan": "GD-ENG-450",
+      "maphong": "P101",
+      "macahoc": "CA-246-TOI",
+      "magv": "GV001",
+      "ngaykhaigiang": "2026-10-05",
+      "ngayketthuc": "2026-11-27",
+      "siso_toida": 25,
+      "siso_hientai": 3,
+      "trangthai": "Đang học"
+    },
+    {
+      "malop": "LOP-ENG-02",
+      "tenlop": "Lớp TOEIC 650+ Khóa 01 (Tối 3-5-7)",
+      "magiaidoan": "GD-ENG-650",
+      "maphong": "P102",
+      "macahoc": "CA-357-TOI",
+      "magv": "GV002",
+      "ngaykhaigiang": "2026-11-17",
+      "ngayketthuc": "2027-01-23",
+      "siso_toida": 25,
+      "siso_hientai": 2,
+      "trangthai": "Đang tuyển sinh"
+    },
+    {
+      "malop": "LOP-THVP-01",
+      "tenlop": "Lớp Tin học Văn phòng Chuẩn K01 (Tối 3-5-7)",
+      "magiaidoan": "LT-THCB",
+      "maphong": "PM201",
+      "macahoc": "CA-357-TOI",
+      "magv": "GV003",
+      "ngaykhaigiang": "2026-10-06",
+      "ngayketthuc": "2026-11-14",
+      "siso_toida": 25,
+      "siso_hientai": 2,
+      "trangthai": "Đang học"
+    }
+  ],
+  "BAIHOC_LOP": [
+    {
+      "mabaihoc": "BHL-ENG01-01",
+      "malop": "LOP-ENG-01",
+      "makhung": "KBH-ENG450-01",
+      "buoithu": 1,
+      "ngayhoc_dukien": "2026-10-05",
+      "ngayhoc_thucte": "2026-10-05",
+      "tenbaihoc": "Listening Part 1: Mô tả tranh người & vật (Photographs)",
+      "kynang_trongtam": "Listening",
+      "tomtat_noidung": "Đã hoàn thành lý thuyết & luyện nghe 20 tranh mẫu tại phòng P101."
+    },
+    {
+      "mabaihoc": "BHL-ENG01-02",
+      "malop": "LOP-ENG-01",
+      "makhung": "KBH-ENG450-02",
+      "buoithu": 2,
+      "ngayhoc_dukien": "2026-10-07",
+      "ngayhoc_thucte": "2026-10-07",
+      "tenbaihoc": "Reading Part 5: Từ loại & Cấu trúc câu cơ bản (Incomplete Sentences)",
+      "kynang_trongtam": "Reading",
+      "tomtat_noidung": "Đã giải 30 câu trắc nghiệm từ loại Part 5 và chữa chi tiết các hậu tố."
+    },
+    {
+      "mabaihoc": "BHL-ENG01-03",
+      "malop": "LOP-ENG-01",
+      "makhung": "KBH-ENG450-03",
+      "buoithu": 3,
+      "ngayhoc_dukien": "2026-10-09",
+      "ngayhoc_thucte": "2026-10-09",
+      "tenbaihoc": "Listening Part 2: Câu hỏi Wh-Questions & Bẫy từ đồng âm",
+      "kynang_trongtam": "Listening",
+      "tomtat_noidung": "Luyện phản xạ 25 câu hỏi Part 2, đính kèm Audio + Handout và giao bài tập BT-ENG01-03."
+    },
+    {
+      "mabaihoc": "BHL-ENG01-04",
+      "malop": "LOP-ENG-01",
+      "makhung": "KBH-ENG450-04",
+      "buoithu": 4,
+      "ngayhoc_dukien": "2026-10-12",
+      "ngayhoc_thucte": "2026-10-12",
+      "tenbaihoc": "Reading Part 5 & 6: Thì động từ & Sự hòa hợp Chủ ngữ – Động từ",
+      "kynang_trongtam": "Reading",
+      "tomtat_noidung": "Ôn tập 6 thì TOEIC trọng tâm và làm Mini-Test Part 5 & 6."
+    },
+    {
+      "mabaihoc": "BHL-ENG02-01",
+      "malop": "LOP-ENG-02",
+      "makhung": "KBH-ENG650-01",
+      "buoithu": 1,
+      "ngayhoc_dukien": "2026-11-17",
+      "ngayhoc_thucte": null,
+      "tenbaihoc": "Listening Part 3: Hội thoại ngắn & Kỹ thuật Paraphrasing",
+      "kynang_trongtam": "Listening",
+      "tomtat_noidung": "Buổi học khai giảng dự kiến của lớp TOEIC 650+."
+    },
+    {
+      "mabaihoc": "BHL-THVP01-01",
+      "malop": "LOP-THVP-01",
+      "makhung": "KBH-THCB-01",
+      "buoithu": 1,
+      "ngayhoc_dukien": "2026-10-06",
+      "ngayhoc_thucte": "2026-10-06",
+      "tenbaihoc": "Microsoft Word: Định dạng văn bản hành chính & Thiết lập Tab, Styles",
+      "kynang_trongtam": "Word",
+      "tomtat_noidung": "Thực hành soạn thảo công văn và tạo mục lục tự động trên Phòng máy PM201."
+    },
+    {
+      "mabaihoc": "BHL-THVP01-02",
+      "malop": "LOP-THVP-01",
+      "makhung": "KBH-THCB-02",
+      "buoithu": 2,
+      "ngayhoc_dukien": "2026-10-08",
+      "ngayhoc_thucte": "2026-10-08",
+      "tenbaihoc": "Microsoft Excel: Nhập liệu chuẩn & Các hàm thống kê IF, SUMIFS, COUNTIFS",
+      "kynang_trongtam": "Excel",
+      "tomtat_noidung": "Thực hành hàm thống kê doanh số nhiều điều kiện trên Excel."
+    },
+    {
+      "mabaihoc": "BHL-THVP01-03",
+      "malop": "LOP-THVP-01",
+      "makhung": "KBH-THCB-03",
+      "buoithu": 3,
+      "ngayhoc_dukien": "2026-10-10",
+      "ngayhoc_thucte": "2026-10-10",
+      "tenbaihoc": "Microsoft Excel: Hàm dò tìm VLOOKUP, HLOOKUP, INDEX – MATCH",
+      "kynang_trongtam": "Excel",
+      "tomtat_noidung": "Thực hành hàm dò tìm trên Phòng máy PM201, đính kèm Slide + File mẫu và giao bài tập BT-THVP01-03."
+    }
+  ],
+  "TAILIEU_BAIHOC": [
+    {
+      "matailieu": "TL-KHUNG-01",
+      "makhung": "KBH-ENG450-01",
+      "mabaihoc": null,
+      "ten_file": "Audio_Mau_TOEIC_Part1_Photographs.mp3",
+      "loai_file": ".mp3",
+      "duongdan_file": "/files/khung/Audio_Mau_TOEIC_Part1_Photographs.mp3",
+      "ngaytao": "2026-09-01 08:00:00"
+    },
+    {
+      "matailieu": "TL-KHUNG-02",
+      "makhung": "KBH-ENG450-01",
+      "mabaihoc": null,
+      "ten_file": "Handout_TuVung_DongTuHanhDong_Part1.pdf",
+      "loai_file": ".pdf",
+      "duongdan_file": "/files/khung/Handout_TuVung_DongTuHanhDong_Part1.pdf",
+      "ngaytao": "2026-09-01 08:02:00"
+    },
+    {
+      "matailieu": "TL-KHUNG-03",
+      "makhung": "KBH-ENG450-03",
+      "mabaihoc": null,
+      "ten_file": "Audio_Mau_TOEIC_Part2_WhQuestions.mp3",
+      "loai_file": ".mp3",
+      "duongdan_file": "/files/khung/Audio_Mau_TOEIC_Part2_WhQuestions.mp3",
+      "ngaytao": "2026-09-01 08:05:00"
+    },
+    {
+      "matailieu": "TL-KHUNG-04",
+      "makhung": "KBH-ENG450-03",
+      "mabaihoc": null,
+      "ten_file": "Slide_ChienThuat_Part2_Homophones.pdf",
+      "loai_file": ".pdf",
+      "duongdan_file": "/files/khung/Slide_ChienThuat_Part2_Homophones.pdf",
+      "ngaytao": "2026-09-01 08:06:00"
+    },
+    {
+      "matailieu": "TL-KHUNG-05",
+      "makhung": "KBH-THCB-03",
+      "mabaihoc": null,
+      "ten_file": "Slide_Chuan_VLOOKUP_INDEX_MATCH.pptx",
+      "loai_file": ".pptx",
+      "duongdan_file": "/files/khung/Slide_Chuan_VLOOKUP_INDEX_MATCH.pptx",
+      "ngaytao": "2026-09-02 09:00:00"
+    },
+    {
+      "matailieu": "TL-KHUNG-06",
+      "makhung": "KBH-THCB-03",
+      "mabaihoc": null,
+      "ten_file": "BaiMau_ThucHanh_VLOOKUP.xlsx",
+      "loai_file": ".xlsx",
+      "duongdan_file": "/files/khung/BaiMau_ThucHanh_VLOOKUP.xlsx",
+      "ngaytao": "2026-09-02 09:05:00"
+    },
+    {
+      "matailieu": "TL-LOP-01",
+      "makhung": null,
+      "mabaihoc": "BHL-ENG01-01",
+      "ten_file": "Track01_Part1_20Photos_Practice.mp3",
+      "loai_file": ".mp3",
+      "duongdan_file": "/files/lop/LOP-ENG-01/Track01_Part1_20Photos_Practice.mp3",
+      "ngaytao": "2026-10-05 17:30:00"
+    },
+    {
+      "matailieu": "TL-LOP-02",
+      "makhung": null,
+      "mabaihoc": "BHL-ENG01-01",
+      "ten_file": "DeIn_20Tranh_Listening_Part1_Buoi1.pdf",
+      "loai_file": ".pdf",
+      "duongdan_file": "/files/lop/LOP-ENG-01/DeIn_20Tranh_Listening_Part1_Buoi1.pdf",
+      "ngaytao": "2026-10-05 17:32:00"
+    },
+    {
+      "matailieu": "TL-LOP-03",
+      "makhung": null,
+      "mabaihoc": "BHL-ENG01-03",
+      "ten_file": "Track03_Part2_WhQuestions_Full.mp3",
+      "loai_file": ".mp3",
+      "duongdan_file": "/files/lop/LOP-ENG-01/Track03_Part2_WhQuestions_Full.mp3",
+      "ngaytao": "2026-10-09 17:30:00"
+    },
+    {
+      "matailieu": "TL-LOP-04",
+      "makhung": null,
+      "mabaihoc": "BHL-ENG01-03",
+      "ten_file": "Handout_Transcript_And_TrapWords_Buoi3.pdf",
+      "loai_file": ".pdf",
+      "duongdan_file": "/files/lop/LOP-ENG-01/Handout_Transcript_And_TrapWords_Buoi3.pdf",
+      "ngaytao": "2026-10-09 17:32:00"
+    },
+    {
+      "matailieu": "TL-LOP-05",
+      "makhung": null,
+      "mabaihoc": "BHL-THVP01-03",
+      "ten_file": "Slide_HuongDan_VLOOKUP_INDEX_MATCH.pptx",
+      "loai_file": ".pptx",
+      "duongdan_file": "/files/lop/LOP-THVP-01/Slide_HuongDan_VLOOKUP_INDEX_MATCH.pptx",
+      "ngaytao": "2026-10-10 17:15:00"
+    },
+    {
+      "matailieu": "TL-LOP-06",
+      "makhung": null,
+      "mabaihoc": "BHL-THVP01-03",
+      "ten_file": "DuLieu_ThucHanh_BangGia_Va_HoaDon.xlsx",
+      "loai_file": ".xlsx",
+      "duongdan_file": "/files/lop/LOP-THVP-01/DuLieu_ThucHanh_BangGia_Va_HoaDon.xlsx",
+      "ngaytao": "2026-10-10 17:16:00"
+    }
+  ],
+  "GHIDANH": [
+    {
+      "maghidanh": "GD-2026-0101",
+      "ngaydangky": "2026-09-25",
+      "mahv": "HV001",
+      "malop": "LOP-ENG-01",
+      "manv_giaovu": "NV01",
+      "trangthai": "Đang học",
+      "ghichu": "Đã chuyển khoản học phí 2.800.000đ; [x] Sĩ số hợp lệ; [x] Không trùng Ca học cố định."
+    },
+    {
+      "maghidanh": "GD-2026-0102",
+      "ngaydangky": "2026-09-26",
+      "mahv": "HV002",
+      "malop": "LOP-ENG-01",
+      "manv_giaovu": "NV01",
+      "trangthai": "Đang học",
+      "ghichu": "Đã chuyển khoản học phí 2.800.000đ; [x] Sĩ số hợp lệ; [x] Không trùng Ca học cố định."
+    },
+    {
+      "maghidanh": "GD-2026-0115",
+      "ngaydangky": "2026-10-01",
+      "mahv": "HV015",
+      "malop": "LOP-ENG-01",
+      "manv_giaovu": "NV01",
+      "trangthai": "Đang học",
+      "ghichu": "Chuyển đổi từ phiếu tư vấn TV-2026-008 (Đã CK 2.800.000đ): Xếp lớp TOEIC 450+ Ca Tối 2-4-6 Phòng P101."
+    },
+    {
+      "maghidanh": "GD-2026-0116",
+      "ngaydangky": "2026-10-15",
+      "mahv": "HV003",
+      "malop": "LOP-ENG-02",
+      "manv_giaovu": "NV02",
+      "trangthai": "Đang học",
+      "ghichu": "Đã chuyển khoản học phí 3.500.000đ: Xếp lớp TOEIC 650+ Ca Tối 3-5-7 Phòng P102."
+    },
+    {
+      "maghidanh": "GD-2026-0117",
+      "ngaydangky": "2026-10-16",
+      "mahv": "HV004",
+      "malop": "LOP-ENG-02",
+      "manv_giaovu": "NV02",
+      "trangthai": "Đang học",
+      "ghichu": "Đã chuyển khoản học phí 3.500.000đ: Xếp lớp TOEIC 650+ Ca Tối 3-5-7 Phòng P102."
+    },
+    {
+      "maghidanh": "GD-2026-0118",
+      "ngaydangky": "2026-10-02",
+      "mahv": "HV001",
+      "malop": "LOP-THVP-01",
+      "manv_giaovu": "NV01",
+      "trangthai": "Đang học",
+      "ghichu": "Đã chuyển khoản 2.200.000đ - Học đồng thời Tiếng Anh (Tối 2-4-6) và Tin học (Tối 3-5-7)."
+    },
+    {
+      "maghidanh": "GD-2026-0119",
+      "ngaydangky": "2026-10-03",
+      "mahv": "HV016",
+      "malop": "LOP-THVP-01",
+      "manv_giaovu": "NV02",
+      "trangthai": "Đang học",
+      "ghichu": "Đã chuyển khoản học phí 2.200.000đ; [x] Sĩ số hợp lệ; [x] Không trùng Ca học cố định."
+    }
+  ],
+  "DANGKY_TUVAN": [
+    {
+      "maphieu": "TV-2026-008",
+      "ngaygui": "2026-10-01 09:15:00",
+      "hoten": "Lê Hoàng Nam",
+      "sodienthoai": "0912345678",
+      "email": "hoangnam.le@gmail.com",
+      "facebook_zalo": "Zalo: 0912345678",
+      "nhucau": "Tư vấn lộ trình TOEIC",
+      "makhoahoc_quantam": "KH-ENG",
+      "magiaidoan_quantam": "GD-ENG-450",
+      "noidung_cauhoi": "Mình mất gốc tiếng Anh muốn đạt mốc TOEIC 450+ để xét tốt nghiệp thì học lớp tối 2-4-6 còn chỗ không ạ?",
+      "trangthai": "Đã liên lạc",
+      "manv_giaovu": "NV01",
+      "kenh_lienlac": "Zalo",
+      "ngaylienlac": "2026-10-01 10:05:00",
+      "ghichu_tuvan": "Đã liên hệ qua Zalo 0912345678 tư vấn Giai đoạn 1 TOEIC 450+ (24 buổi), khách đồng ý học lớp LOP-ENG-01 và đã chuyển đổi thành học viên HV015.",
+      "mahv_chuyendoi": "HV015"
+    },
+    {
+      "maphieu": "TV-2026-009",
+      "ngaygui": "2026-11-12 14:20:00",
+      "hoten": "Đặng Ngọc Minh Anh",
+      "sodienthoai": null,
+      "email": "minhanh.dang@gmail.com",
+      "facebook_zalo": "fb.com/minhanh.dang26",
+      "nhucau": "Hỏi lịch khai giảng",
+      "makhoahoc_quantam": "KH-ENG",
+      "magiaidoan_quantam": "GD-ENG-650",
+      "noidung_cauhoi": "Em đã có nền 450+, muốn hỏi lịch khai giảng Giai đoạn 2 TOEIC 650+ buổi tối 3-5-7.",
+      "trangthai": "Chờ liên lạc",
+      "manv_giaovu": null,
+      "kenh_lienlac": null,
+      "ngaylienlac": null,
+      "ghichu_tuvan": null,
+      "mahv_chuyendoi": null
+    },
+    {
+      "maphieu": "TV-2026-010",
+      "ngaygui": "2026-11-13 16:45:00",
+      "hoten": "Võ Quốc Huy",
+      "sodienthoai": "0987654321",
+      "email": null,
+      "facebook_zalo": "Zalo: 0987654321",
+      "nhucau": "Tư vấn Tin học VP",
+      "makhoahoc_quantam": "KH-THCB",
+      "magiaidoan_quantam": "LT-THCB",
+      "noidung_cauhoi": "Trung tâm cho mình hỏi khóa Tin học văn phòng có được thực hành 1 người 1 máy tính không?",
+      "trangthai": "Chờ liên lạc",
+      "manv_giaovu": null,
+      "kenh_lienlac": null,
+      "ngaylienlac": null,
+      "ghichu_tuvan": null,
+      "mahv_chuyendoi": null
+    }
+  ],
+  "BAITAP": [
+    {
+      "mabaitap": "BT-ENG01-03",
+      "mabaihoc": "BHL-ENG01-03",
+      "tenbaitap": "Bài tập rèn luyện Buổi 3: Nghe 25 câu hỏi TOEIC Part 2 & Giải thích bẫy từ đồng âm",
+      "loai_baitap": "Luyện nghe TOEIC (Listening)",
+      "noidung_yeucau": "Học viên nghe file Audio đính kèm, điền đáp án A/B/C cho 25 câu hỏi Part 2 và ghi chú lại các cặp từ đồng âm/gần âm xuất hiện trong câu.",
+      "file_debai": "DeBai_BT_ENG01_03_Part2_25Cau.pdf",
+      "ngaygiao": "2026-10-09 20:15:00",
+      "hannop": "2026-10-11 23:59:00"
+    },
+    {
+      "mabaitap": "BT-THVP01-03",
+      "mabaihoc": "BHL-THVP01-03",
+      "tenbaitap": "Bài tập thực hành Buổi 3: Lập công thức VLOOKUP & INDEX-MATCH cho Bảng tính lương",
+      "loai_baitap": "Thực hành Excel (.xlsx)",
+      "noidung_yeucau": "Hoàn thiện các cột Phụ cấp chức vụ, Đơn giá theo ngạch bậc bằng hàm VLOOKUP kết hợp IF và xử lý lỗi #N/A.",
+      "file_debai": "BaiTap_Excel_Buoi3_VLOOKUP.xlsx",
+      "ngaygiao": "2026-10-10 20:15:00",
+      "hannop": "2026-10-13 23:59:00"
+    }
+  ],
+  "BAINOP_HV": [
+    {
+      "mabainop": "BN-2026-001",
+      "mabaitap": "BT-ENG01-03",
+      "mahv": "HV001",
+      "ngaynop": "2026-10-11 19:30:00",
+      "file_bailam": "TranNgocMinhAnh_BT_ENG01_03_Part2.docx",
+      "ghichu_nop": "Em nộp bài tập nghe buổi 3 đúng hạn ạ.",
+      "trangthai_nop": "Đúng hạn",
+      "nhanxet_gv": "Em đạt 22/25 câu rất tốt! Cần lưu ý Câu 14 và Câu 19: câu hỏi bắt đầu bằng \"Where\" nhưng đáp án đúng dùng cách trả lời gián tiếp \"Ask Ms. Parker\", em bị mắc bẫy từ đồng âm \"wear / where\" ở đáp án A. Hãy nghe lại Track 03 phút 04:15 nhé.",
+      "ngaynhanxet": "2026-10-12 09:00:00"
+    },
+    {
+      "mabainop": "BN-2026-002",
+      "mabaitap": "BT-ENG01-03",
+      "mahv": "HV015",
+      "ngaynop": "2026-10-12 08:45:00",
+      "file_bailam": "LeHoangNam_BT_ENG01_03_Part2.docx",
+      "ghichu_nop": "Em xin phép nộp trễ do tối qua mất mạng ạ.",
+      "trangthai_nop": "Trễ hạn",
+      "nhanxet_gv": "Em làm đúng 18/25 câu. Các câu hỏi \"When\" và \"Who\" em bắt từ khóa tốt, tuy nhiên còn sai 4 câu hỏi \"Why\" do chưa nhận ra cấu trúc chỉ mục đích \"To + V0\". Em xem lại file Handout trang 3 thầy đã khoanh kỹ.",
+      "ngaynhanxet": "2026-10-12 10:15:00"
+    },
+    {
+      "mabainop": "BN-2026-003",
+      "mabaitap": "BT-THVP01-03",
+      "mahv": "HV001",
+      "ngaynop": "2026-10-13 21:10:00",
+      "file_bailam": "TranNgocMinhAnh_BT_THVP01_03_VLOOKUP.xlsx",
+      "ghichu_nop": "Em nộp file thực hành VLOOKUP buổi 3 (chưa chấm nên vẫn có thể nộp lại).",
+      "trangthai_nop": "Đúng hạn",
+      "nhanxet_gv": null,
+      "ngaynhanxet": null
+    }
+  ]
+}

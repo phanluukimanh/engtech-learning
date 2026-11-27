@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bộ Sơ Đồ Hệ Thống EngTech Learning - Trình Chiếu Báo Cáo STU</title>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #FDF8E6;
+      color: #2c2a14;
+      margin: 0;
+      padding: 24px;
+    }
+    .header {
+      max-width: 1200px;
+      margin: 0 auto 24px auto;
+      background: #8D8741;
+      color: #fff;
+      padding: 20px 28px;
+      border-radius: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    }
+    .header h1 { margin: 0; font-size: 20px; }
+    .header p { margin: 6px 0 0 0; font-size: 13px; color: #FBEEC1; }
+    .btn-print {
+      background: #FBEEC1;
+      color: #4a4620;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .toc {
+      max-width: 1200px;
+      margin: 0 auto 24px auto;
+      background: #fff;
+      border: 1px solid #DAAD86;
+      border-radius: 14px;
+      padding: 16px 24px;
+    }
+    .toc a {
+      display: inline-block;
+      margin: 4px 10px 4px 0;
+      padding: 6px 12px;
+      background: #FDF8E6;
+      border: 1px solid #DAAD86;
+      border-radius: 8px;
+      color: #4a4620;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .toc a:hover { background: #8D8741; color: #fff; }
+    .card {
+      max-width: 1200px;
+      margin: 0 auto 28px auto;
+      background: #fff;
+      border: 1px solid #DAAD86;
+      border-top: 5px solid #8D8741;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+      page-break-inside: avoid;
+    }
+    .card h2 {
+      margin: 0 0 16px 0;
+      font-size: 17px;
+      color: #4a4620;
+      border-bottom: 1px solid #f1ece0;
+      padding-bottom: 10px;
+    }
+    .mermaid {
+      display: flex;
+      justify-content: center;
+      overflow-x: auto;
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toc, .btn-print { display: none; }
+      .card { box-shadow: none; border: 1px solid #ccc; }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <h1>BỘ 11 SƠ ĐỒ HỆ THỐNG ENGTECH LEARNING (TRÌNH CHIẾU CHO GIẢNG VIÊN)</h1>
+      <p>Đề tài: Xây dựng Hệ thống Quản lý Đào tạo và Hỗ trợ Học tập cho Trung tâm Ngoại ngữ &amp; Tin học Văn phòng • SV: Phan Lưu Kim Anh</p>
+    </div>
+    <button class="btn-print" onclick="window.print()">In / Lưu thành PDF</button>
+  </div>
+
+  <div class="toc">
+    <a href="#s1">1. Kiến trúc Tổng thể</a>
+    <a href="#s2">2. Phân cấp Chức năng (BFD)</a>
+    <a href="#s3">3. Use Case Tổng quát</a>
+    <a href="#s4">4. Flowchart Tư vấn &amp; Cấp TK</a>
+    <a href="#s5">5. Flowchart Mở lớp 4 bước</a>
+    <a href="#s6">6. Flowchart Ghi danh 3 bước</a>
+    <a href="#s7">7. ERD 16 Bảng chuẩn 3NF</a>
+    <a href="#s8">8. Activity Diagram (Swimlane)</a>
+    <a href="#s9">9. Sequence Đăng nhập SHA-256</a>
+    <a href="#s10">10. Sequence Ghi danh Tuần tự</a>
+    <a href="#s11">11. Vòng đời Lớp học</a>
+  </div>
+
+  <div class="card" id="s1">
+    <h2>1. Sơ đồ Kiến trúc Tổng thể (client/ – server/ – MySQL)</h2>
+    <div class="mermaid">
+flowchart TD
+    subgraph Users["05 Tác nhân sử dụng"]
+        U1["Khách tìm hiểu"]
+        U2["Học viên (HVxxx)"]
+        U3["Giảng viên (GVxxx)"]
+        U4["Nhân viên Giáo vụ (NVxxx)"]
+        U5["Quản trị viên (admin)"]
+    end
+    subgraph Client["Tầng Giao diện - client/ (Port 5173)"]
+        UI["ReactJS + TypeScript + Tailwind CSS (Vite Proxy)"]
+    end
+    subgraph Server["Tầng Xử lý Nghiệp vụ - server/ (Port 3001)"]
+        API["Node.js + Express REST API"]
+        AUTH["Xác thực SHA-256 & Phân quyền RBAC"]
+        QUEUE["Khóa tuần tự Giao dịch & Giờ chuẩn UTC+7"]
+        UPLOAD["Kiểm soát Tải tệp (<= 25MB)"]
+    end
+    subgraph Data["Tầng Lưu trữ Dữ liệu"]
+        MYSQL[("MySQL WampServer - 16 Bảng chuẩn 3NF (Port 3306)")]
+        FILES[("Kho tệp tĩnh - /uploads & /files")]
+    end
+    Users --> UI
+    UI -- "HTTP / JSON" --> API
+    API --> AUTH
+    API --> QUEUE
+    API --> UPLOAD
+    AUTH --> MYSQL
+    QUEUE --> MYSQL
+    UPLOAD --> FILES
+    </div>
+  </div>
+
+  <div class="card" id="s2">
+    <h2>2. Sơ đồ Phân cấp Chức năng Tổng quát (BFD – 5 Nhóm, 17 Chức năng)</h2>
+    <div class="mermaid">
+flowchart TD
+    ROOT["HỆ THỐNG QUẢN LÝ ĐÀO TẠO VÀ HỖ TRỢ HỌC TẬP (ENGTECH LEARNING)"]
+    G1["1. Quản lý Danh mục Đào tạo"]
+    G2["2. Quản lý Mở lớp, Tư vấn và Ghi danh"]
+    G3["3. Quản lý Giảng dạy, Điểm danh và Rèn luyện"]
+    G4["4. Thống kê và Báo cáo Đào tạo"]
+    G5["5. Quản trị Hệ thống và Phân quyền"]
+    ROOT --- G1
+    ROOT --- G2
+    ROOT --- G3
+    ROOT --- G4
+    ROOT --- G5
+    G1 --- F11["1.1. Quản lý Khóa học & Bài học khung"]
+    G1 --- F12["1.2. Quản lý Phòng, Ca & Lịch nghỉ Lễ"]
+    G1 --- F13["1.3. Quản lý Hồ sơ Giảng viên"]
+    G2 --- F21["2.1. Mở lớp cố định & Vận hành trạng thái"]
+    G2 --- F22["2.2. Tra cứu lớp & Gửi đăng ký tư vấn"]
+    G2 --- F23["2.3. Tiếp nhận, Tư vấn & Cấp TK qua Email"]
+    G2 --- F24["2.4. Ghi danh xếp lớp, Đổi/Hủy & Thôi học"]
+    G3 --- F31["3.1. Xem lịch dạy & Đăng học liệu lớp"]
+    G3 --- F32["3.2. Điểm danh theo buổi ngày học"]
+    G3 --- F33["3.3. Giao bài tập theo bài học & kỹ năng"]
+    G3 --- F34["3.4. Chấm điểm, Sửa bài & ĐTB 2 kỹ năng"]
+    G3 --- F35["3.5. Nộp bài tập trực tuyến"]
+    G3 --- F36["3.6. Xem TKB, Tài liệu & Tiến độ cá nhân"]
+    G4 --- F41["4.1. Thống kê tư vấn, Sĩ số & Phòng - Ca"]
+    G4 --- F42["4.2. Thống kê chuyên cần & Kết quả bài tập"]
+    G5 --- F51["5.1. Đăng nhập, Đổi MK & Tài khoản cá nhân"]
+    G5 --- F52["5.2. Quản lý Nhân sự & Phân quyền tài khoản"]
+    </div>
+  </div>
+
+  <div class="card" id="s3">
+    <h2>3. Sơ đồ Use Case Tổng quát (5 Actors & 5 Nhóm chức năng)</h2>
+    <div class="mermaid">
+flowchart LR
+    subgraph Left["Tác nhân Học tập & Tìm hiểu"]
+        Guest(("Khách tìm hiểu"))
+        Student(("Học viên"))
+        Teacher(("Giảng viên"))
+        Student -->|"<<generalization>>"| Guest
+    end
+    subgraph Boundary["Hệ thống EngTech Learning"]
+        UC1(["UC1. Quản lý Danh mục Đào tạo"])
+        UC2(["UC2. Quản lý Mở lớp, Tư vấn & Ghi danh"])
+        UC3(["UC3. Giảng dạy, Điểm danh & Rèn luyện LMS"])
+        UC4(["UC4. Thống kê & Báo cáo Đào tạo"])
+        UC5(["UC5. Quản trị Hệ thống & Phân quyền"])
+    end
+    subgraph Right["Tác nhân Điều hành & Quản trị"]
+        Staff(("Nhân viên Giáo vụ"))
+        Admin(("Quản trị viên"))
+    end
+    Guest --- UC2
+    Student --- UC3
+    Student --- UC5
+    Teacher --- UC3
+    Teacher --- UC5
+    UC1 --- Staff
+    UC2 --- Staff
+    UC3 --- Staff
+    UC4 --- Staff
+    UC5 --- Staff
+    UC1 --- Admin
+    UC4 --- Admin
+    UC5 --- Admin
+    </div>
+  </div>
+
+  <div class="card" id="s4">
+    <h2>4. Lưu đồ Nghiệp vụ 1: Tư vấn &rarr; Chuyển khoản &rarr; Cấp tài khoản Email &amp; Xếp lớp</h2>
+    <div class="mermaid">
+flowchart TD
+    A(["Bắt đầu: Khách vào Trang chủ"]) --> B["Chọn lớp/khóa & nhập Form tư vấn (Họ tên + >= 1 kênh liên hệ)"]
+    B --> C{"Dữ liệu hợp lệ & <= 3 phiếu/15 phút?"}
+    C -- "Không" --> C1["Báo lỗi trường thiếu hoặc vượt giới hạn"] --> B
+    C -- "Có" --> D["Lưu DANGKY_TUVAN (Chờ liên lạc)"]
+    D --> E["Giáo vụ liên hệ Zalo tư vấn lộ trình & báo giá học phí"]
+    E --> F["Cập nhật ghi chú & chuyển sang 'Đã liên lạc'"]
+    F --> G{"Khách đồng ý mua & đã chuyển khoản?"}
+    G -- "Chưa" --> Z1(["Kết thúc: Lưu lịch sử tư vấn"])
+    G -- "Đã CK & gửi Email" --> H["Giáo vụ tích 'Đã nhận chuyển khoản', nhập Email & chọn Lớp"]
+    H --> I{"Email chưa trùng & Lớp còn chỗ?"}
+    I -- "Không" --> I1["Báo lỗi trùng Email hoặc Lớp đã đầy"] --> H
+    I -- "Có" --> J["Tạo HOCVIEN + NGUOIDUNG (SHA-256) + GHIDANH (+1 sĩ số)"]
+    J --> K["Học viên đăng nhập bằng Email & đổi mật khẩu lần đầu"] --> Z2(["Kết thúc: Vào lớp học"])
+    </div>
+  </div>
+
+  <div class="card" id="s5">
+    <h2>5. Lưu đồ Nghiệp vụ 2: Mở lớp cố định 4 bước kiểm tra</h2>
+    <div class="mermaid">
+flowchart TD
+    A(["Bắt đầu: Giáo vụ mở lớp mới"]) --> B["Chọn Lộ trình, Phòng, Ca, Giảng viên, Ngày khai giảng, Sĩ số tối đa"]
+    B --> C{"1. Khóa Tin học có xếp vào Phòng Máy?"}
+    C -- "Sai" --> ERR["Báo lỗi ràng buộc & chỉ rõ đối tượng vi phạm"] --> B
+    C -- "Đạt" --> D{"2. Sĩ số <= Sức chứa phòng?"}
+    D -- "Vượt" --> ERR
+    D -- "Đạt" --> E{"3. Giảng viên đúng tổ chuyên môn?"}
+    E -- "Sai" --> ERR
+    E -- "Đạt" --> F{"4. Không trùng Phòng/GV cùng Ca giao thời gian?"}
+    F -- "Trùng lịch" --> ERR
+    F -- "Đạt" --> G["Tra danh mục Ngày nghỉ Lễ -> Tính Ngày kết thúc"]
+    G --> H["Lưu LOPHOC + Sinh tách biệt Buổi học & Bài học của lớp"] --> Z(["Kết thúc"])
+    </div>
+  </div>
+
+  <div class="card" id="s6">
+    <h2>6. Lưu đồ Nghiệp vụ 3: Ghi danh Xếp lớp 3 bước &amp; Đổi / Hủy / Thôi học</h2>
+    <div class="mermaid">
+flowchart TD
+    A(["Bắt đầu: Giáo vụ ghi danh tại quầy"]) --> B["Nhập SĐT tra cứu hồ sơ HOCVIEN"]
+    B --> C{"Đã có hồ sơ & dùng chung người cũ?"}
+    C -- "Dùng lại" --> D["Chọn mã HVxxx cũ"]
+    C -- "Người thân dùng chung SĐT" --> E["Tạo hồ sơ mới sinh mã HVyyy riêng"]
+    D --> F["Chọn Lớp Đang tuyển sinh cần xếp"]
+    E --> F
+    F --> G{"Đạt 3 bước: Còn chỗ, Chưa học lớp này, Không trùng Ca cố định?"}
+    G -- "Vi phạm" --> G1["Chặn ghi danh & báo rõ mã lớp bị trùng/đầy"] --> F
+    G -- "Đạt 3/3" --> H["Tạo GHIDANH (Đang học) & +1 siso_hientai (Transaction)"]
+    H --> I{"Phát sinh biến động sau ghi danh?"}
+    I -- "Đổi/Hủy trước khai giảng" --> J["Hoàn trả -1 sĩ số lớp cũ & ghi Audit Log"] --> Z(["Kết thúc"])
+    I -- "Nghỉ ngang giữa khóa" --> K["Đánh dấu 'Thôi học', ẩn khỏi điểm danh mới"] --> Z
+    I -- "Học bình thường" --> Z
+    </div>
+  </div>
+
+  <div class="card" id="s7">
+    <h2>7. Mô hình Thực thể Kết hợp (ERD – 16 Bảng chuẩn 3NF)</h2>
+    <div class="mermaid">
+erDiagram
+    KHOAHOC ||--o{ GIAIDOAN_LOTRINH : "co"
+    GIAIDOAN_LOTRINH ||--o{ KHUNG_BAIHOC : "gom"
+    GIAIDOAN_LOTRINH ||--o{ LOPHOC : "mo_lop"
+    PHONGHOC ||--o{ LOPHOC : "co_dinh_phong"
+    CAHOC ||--o{ LOPHOC : "co_dinh_ca"
+    GIANGVIEN ||--o{ LOPHOC : "phu_trach"
+    NGUOIDUNG ||--o| GIANGVIEN : "lien_ket"
+    NGUOIDUNG ||--o| NHANVIEN_GIAOVU : "lien_ket"
+    NGUOIDUNG ||--o| HOCVIEN : "lien_ket"
+    LOPHOC ||--o{ BAIHOC_LOP : "trien_khai"
+    KHUNG_BAIHOC ||--o{ BAIHOC_LOP : "ke_thua"
+    KHUNG_BAIHOC ||--o{ TAILIEU_BAIHOC : "tai_lieu_khung"
+    BAIHOC_LOP ||--o{ TAILIEU_BAIHOC : "tai_lieu_lop"
+    HOCVIEN ||--o{ GHIDANH : "dang_ky"
+    LOPHOC ||--o{ GHIDANH : "tiep_nhan"
+    NHANVIEN_GIAOVU ||--o{ GHIDANH : "xu_ly"
+    KHOAHOC ||--o{ DANGKY_TUVAN : "quan_tam"
+    NHANVIEN_GIAOVU ||--o{ DANGKY_TUVAN : "tu_van"
+    HOCVIEN ||--o{ DANGKY_TUVAN : "chuyen_doi"
+    BAIHOC_LOP ||--o{ BAITAP : "giao_bai"
+    BAITAP ||--o{ BAINOP_HV : "nhan_bai"
+    HOCVIEN ||--o{ BAINOP_HV : "nop_bai"
+    </div>
+  </div>
+
+  <div class="card" id="s8">
+    <h2>8. Sơ đồ Hoạt động (Activity Diagram – Swimlane): Điểm danh &amp; Nộp/Chấm Bài tập LMS</h2>
+    <div class="mermaid">
+flowchart TD
+    subgraph HV["Học viên (client/)"]
+        H1["Đăng nhập bằng Email cá nhân"]
+        H2["Xem Lộ trình, Nghe Audio MP3, Tải tài liệu"]
+        H3["Tải lên tệp bài làm (<= 10MB)"]
+        H4["Xem nhận xét sửa bài & Tiến độ 2 kỹ năng"]
+    end
+    subgraph GV["Giảng viên / Giáo vụ (client/)"]
+        G1["Mở thẻ Lớp -> Bấm Điểm Danh"]
+        G2["Tích Vắng nếu có & Lưu sổ điểm danh"]
+        G3["Đăng học liệu & Giao bài tập theo chuyên đề"]
+        G4["Chấm điểm thang 10 & Ghi nhận xét sửa bài"]
+    end
+    subgraph SYS["Hệ thống Server & MySQL"]
+        S1["Kiểm tra ngày <= UTC+7 & cảnh báo vắng > 20%"]
+        S2["Kiểm tra định dạng, gắn nhãn Đúng hạn / Trễ hạn"]
+        S3["Khóa nộp đè sau khi đã có nhận xét chấm"]
+    end
+    G1 --> G2 --> S1
+    G3 --> H1 --> H2 --> H3 --> S2 --> G4 --> S3 --> H4
+    </div>
+  </div>
+
+  <div class="card" id="s9">
+    <h2>9. Sơ đồ Tuần tự 1 (Sequence Diagram): Đăng nhập xác thực SHA-256 &amp; Phân luồng RBAC</h2>
+    <div class="mermaid">
+sequenceDiagram
+    actor User as Người dùng
+    participant UI as client/ LoginPage
+    participant API as server/ /api/auth/login
+    participant DB as MySQL (NGUOIDUNG, HOCVIEN, GHIDANH)
+    User->>UI: Nhập Email hoặc Mã định danh + Mật khẩu
+    UI->>API: POST /api/auth/login (JSON)
+    API->>DB: Truy vấn tài khoản theo tendangnhap / Email
+    DB-->>API: Trả về bản ghi NGUOIDUNG (matkhau_hash, vaitro, trangthai)
+    API->>API: Băm SHA-256 mật khẩu nhập & đối chiếu matkhau_hash
+    alt Sai mật khẩu hoặc Tài khoản bị khóa
+        API-->>UI: 200 { success: false, message: Lỗi xác thực }
+        UI-->>User: Hiển thị thông báo từ chối đăng nhập
+    else Học viên chưa ghi danh lớp nào
+        API->>DB: Kiểm tra bảng GHIDANH theo mahv
+        DB-->>API: 0 lớp hợp lệ
+        API-->>UI: 200 { success: false, message: Chưa được xếp lớp }
+    else Hợp lệ
+        API-->>UI: 200 { success: true, user, db }
+        UI->>UI: Phân luồng tự động theo vaitro (HV / GV / GVU / ADMIN)
+        UI-->>User: Mở không gian làm việc đúng vai trò
+    end
+    </div>
+  </div>
+
+  <div class="card" id="s10">
+    <h2>10. Sơ đồ Tuần tự 2 (Sequence Diagram): Ghi danh Xếp lớp &amp; Tuần tự hóa cập nhật Sĩ số</h2>
+    <div class="mermaid">
+sequenceDiagram
+    actor GVU as Nhân viên Giáo vụ
+    participant UI as client/ EnrollmentPage
+    participant API as server/ /api/db (writeQueue)
+    participant DB as MySQL (LOPHOC, GHIDANH)
+    GVU->>UI: Chọn Học viên (HVxxx) & Lớp Đang tuyển sinh
+    UI->>UI: Kiểm tra trực quan 3 bước (Chỗ trống, Trùng lớp, Trùng Ca)
+    GVU->>UI: Nhấn Xác nhận Ghi danh (+1 Sĩ số)
+    UI->>API: POST /api/db (Cập nhật GHIDANH + LOPHOC)
+    API->>API: Đưa vào hàng đợi tuần tự writeQueue
+    API->>DB: BEGIN TRANSACTION
+    API->>DB: Kiểm tra siso_hientai < siso_toida & ghi phiếu GHIDANH
+    API->>DB: Cập nhật siso_hientai = COUNT(Đang học)
+    API->>DB: COMMIT
+    DB-->>API: Thành công
+    API-->>UI: { ok: true, syncedToMySql: true }
+    UI-->>GVU: Xuất Phiếu xác nhận Ghi danh (In được)
+    </div>
+  </div>
+
+  <div class="card" id="s11">
+    <h2>11. Sơ đồ Trạng thái Vòng đời Lớp học (LOPHOC)</h2>
+    <div class="mermaid">
+stateDiagram-v2
+    [*] --> DangTuyenSinh : "Mở lớp mới (Đạt 4 bước kiểm tra)"
+    DangTuyenSinh --> DangTuyenSinh : "Dời ngày khai giảng (Tính lại lịch trừ Lễ)"
+    DangTuyenSinh --> HuyLop : "Hủy lớp (Giải phóng ghi danh + Audit Log)"
+    DangTuyenSinh --> DangHoc : "Xác nhận khai giảng"
+    DangHoc --> DangHoc : "Đổi Phòng hoặc Giảng viên phần còn lại"
+    DangHoc --> DaKetThuc : "Đóng lớp khi hết bài nộp tồn đọng (Khóa chỉ đọc)"
+    HuyLop --> [*]
+    DaKetThuc --> [*]
+    </div>
+  </div>
+
+  <script>
+    mermaid.initialize({ startOnLoad: true, theme: 'default', securityLevel: 'loose' });
+  </script>
+</body>
+</html>

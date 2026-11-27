@@ -1,0 +1,6 @@
+# Checklist Giai đoạn 9: Kiểm thử Nghiệp vụ (Testing) & Đối chiếu Quy tắc Tuần 3
+
+- [x] **Kịch bản Test 1 (`BM-01` – `BR01`, `BR11`):** Kiểm thử chặn gửi thiếu kênh liên hệ (`CK_TUVAN_IT_NHAT_1_KENH`), tạo phiếu `Chờ liên lạc`, Giáo vụ liên hệ qua `Zalo`, lưu `ghichu_tuvan`, cập nhật `Đã liên lạc` và chuyển đổi 1 chạm thành Học viên (`mahv_chuyendoi`).
+- [x] **Kịch bản Test 2 (`BM-02`, `BM-03`, `BM-04` – `BR01..BR07`):** Kiểm thử đính kèm đa file vào `TAILIEU_BAIHOC` chuẩn 1NF, kiểm thử chặn đủ 04 tình huống vi phạm `Validation 1 -> 4` khi mở lớp, và kiểm thử mở lớp hợp lệ tự động suy diễn `ngayketthuc` + sao chép `KHUNG_BAIHOC` $\rightarrow$ `BAIHOC_LOP` & `TAILIEU_BAIHOC`.
+- [x] **Kịch bản Test 3 (`BM-05` – `BR08..BR10`):** Kiểm thử cảnh báo trùng SĐT Học viên, kiểm thử chặn đủ 03 tình huống vi phạm `Validation 1 -> 3` khi ghi danh, kiểm thử lập Phiếu Ghi danh `BM-05` (`+1` sĩ số) và chuyển trạng thái `Bảo lưu` / `Đã hủy` (`-1` sĩ số).
+- [x] **Kịch bản Test 4 (`BM-02`, `BM-06`, `BM-07` – `BR12..BR15`):** Kiểm thử đăng đa file học liệu buổi học, nộp bài `Đúng hạn` / `Trễ hạn`, nộp lại bài khi `nhanxet_gv === null`, tính động `Quá hạn` (`GHIDANH LEFT JOIN BAINOP_HV`), khóa nộp lại sau khi giảng viên ghi nhận xét sửa bài (`nhanxet_gv`) và đồng bộ 03 Báo cáo Thống kê `BM-07`.

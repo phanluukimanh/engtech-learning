@@ -1,0 +1,33 @@
+# Báo cáo Kiểm thử Nghiệp vụ & Đối chiếu 15 Quy tắc (`BR01` $\rightarrow$ `BR15`) – Giai đoạn 9
+
+* **Đề tài:** Hệ thống Quản lý Đào tạo và Hỗ trợ Học tập cho Trung tâm Ngoại ngữ và Tin học Văn phòng
+* **Nhóm thực hiện:** Nhóm 528 – Phan Lưu Kim Anh (`DH52300071`) & Nguyễn Hữu Bảo (`DH52302430`)
+* **Giảng viên hướng dẫn:** Cô Nguyễn Thị Thanh Xuân
+* **Cơ sở dữ liệu kiểm thử:** 16 bảng CSDL chuẩn 1NF–3NF (`KHOAHOC`, `GIAIDOAN_LOTRINH`, `KHUNG_BAIHOC`, `BAIHOC_LOP`, `TAILIEU_BAIHOC`, `PHONGHOC`, `CAHOC`, `NGUOIDUNG`, `GIANGVIEN`, `NHANVIEN_GIAOVU`, `HOCVIEN`, `LOPHOC`, `GHIDANH`, `DANGKY_TUVAN`, `BAITAP`, `BAINOP_HV`)
+* **Bộ kiểm thử tự động:** [runStage9Tests.ts](../webapp/src/tests/runStage9Tests.ts)
+
+---
+
+### 1. Tổng hợp Kết quả Thực thi 04 Kịch bản Kiểm thử (`BM-01` $\rightarrow$ `BM-07`)
+
+| Mã Kịch bản | Biểu mẫu & Quy tắc kiểm chứng | Tình huống Kiểm thử (Hợp lệ & Vi phạm) | Kết quả Mong đợi | Kết quả Thực tế | Đánh giá |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| **Test 1.1** | `BM-01` – `BR11` (`CK_TUVAN_IT_NHAT_1_KENH`) | Khách truy cập Web gửi phiếu tư vấn nhưng bỏ trống cả 03 kênh (`SĐT`, `Email`, `Facebook/Zalo`). | Hệ thống chặn gửi và báo lỗi yêu cầu nhập ít nhất 01 kênh liên hệ. | Chặn gửi chính xác và trả về thông báo lỗi `BR11`. | **PASS** |
+| **Test 1.2** | `BM-01` – `BR11` | Khách nhập `Họ tên` + `SĐT / Zalo`, chọn khóa `KH-ENG` giai đoạn `GD-ENG-450` (`TOEIC 450+`) và câu hỏi. | Tự sinh phiếu `TV-2026-xxx` ở trạng thái mặc định `Chờ liên lạc`. | Sinh phiếu `TV-2026-011` trạng thái `Chờ liên lạc`. | **PASS** |
+| **Test 1.3** | `BM-01` – `BR11` | Nhân viên Giáo vụ (`NV01`) liên hệ qua `Zalo`, nhập `ghichu_tuvan` và bấm xác nhận `Đã liên lạc`. | Cập nhật `trangthai = 'Đã liên lạc'`, lưu `manv_giaovu`, `kenh_lienlac = 'Zalo'`, `ngaylienlac`, `ghichu_tuvan`. | Cập nhật đầy đủ các cột vào `DANGKY_TUVAN`. | **PASS** |
+| **Test 1.4** | `BM-01` – `BR08`, `BR11` | Giáo vụ bấm **Chuyển đổi 1 chạm thành Hồ sơ Học viên** trên phiếu tư vấn đã chốt. | Tạo tài khoản `NGUOIDUNG` (`HOC_VIEN`), tạo `HOCVIEN` (`mand` UNIQUE) và cập nhật `mahv_chuyendoi`. | Sinh `HV021` (`ND-HV021`) và gán `mahv_chuyendoi = 'HV021'`. | **PASS** |
+| **Test 2.1** | `BM-02` – `BR01` | Thử khai báo giai đoạn thuộc mã khóa học ngoài phạm vi 02 khóa chuẩn (`KH-ENG`, `KH-THCB`). | Hệ thống chặn theo `BR01`. | Chặn chính xác mã ngoài 02 khóa học chuẩn. | **PASS** |
+| **Test 2.2** | `BM-02` – `BR02` (1NF Exclusive Arc) | Thêm bài học chuẩn Buổi 5 của `LT-THCB` kèm **02 tệp học liệu gốc** (`.pptx` + `.xlsx`). | Lưu `KHUNG_BAIHOC` và lưu 02 dòng vào `TAILIEU_BAIHOC` với `makhung != null, mabaihoc == null`. | Lưu thành công bài học khung kèm 02 tệp chuẩn 1NF. | **PASS** |
+| **Test 2.3** | `BM-03` – `BR04` (`Validation 1` Mở lớp) | Giáo vụ thử mở lớp Tin học văn phòng (`LT-THCB`) xếp vào `Phòng Lý thuyết P101` (`PHONG_LT`). | Chặn mở lớp và báo lỗi yêu cầu chọn `Phòng Máy tính (PHONG_MAY)`. | `Validation 1` trả về `passed = false` và chặn lưu. | **PASS** |
+| **Test 2.4** | `BM-03` – `BR05` (`Validation 2` Mở lớp) | Giáo vụ thử mở lớp với `siso_toida = 30` tại phòng `PM202` (`succhua = 25`). | Chặn mở lớp do vượt sức chứa tối đa của phòng. | `Validation 2` trả về `passed = false` và chặn lưu. | **PASS** |
+| **Test 2.5** | `BM-03`, `BM-04` – `BR06`, `BR07` (`Validation 3 & 4`) | Giáo vụ thử mở lớp trùng `(Phòng P101, Ca CA-246-TOI)` và trùng `(Giảng viên GV001, Ca CA-246-TOI)` với `LOP-ENG-01`. | Chặn mở lớp và chỉ rõ mã lớp `LOP-ENG-01` đang trùng phòng/ca và trùng giảng viên/ca. | `Validation 3` và `Validation 4` đều phát hiện xung đột với `LOP-ENG-01`. | **PASS** |
+| **Test 2.6** | `BM-02..04` – `BR02`, `BR03` | Mở lớp hợp lệ `LOP-THVP-02` (`LT-THCB`, `PM202`, `CA-246-SANG`, `GV003`, `25 chỗ`). | Tự động suy diễn `ngayketthuc`, lưu `LOPHOC`, sao chép `KHUNG_BAIHOC` $\rightarrow$ `BAIHOC_LOP` và kế thừa `TAILIEU_BAIHOC`. | Mở lớp thành công (4/4 Validation Đạt), tự khởi tạo các buổi học & tài liệu lớp. | **PASS** |
+| **Test 3.1** | `BM-05` – `BR08` (Cảnh báo trùng SĐT) | Nhập Số điện thoại `0938000071` (trùng với `HV001 Phan Lưu Kim Anh`) khi tạo hồ sơ học viên. | Hiển thị cảnh báo trùng SĐT để tránh tạo trùng hồ sơ học viên. | Trả về cảnh báo chỉ rõ trùng với `HV001`. | **PASS** |
+| **Test 3.2** | `BM-05` – `BR08` (`Validation 1` Ghi danh) | Thử ghi danh `HV016` vào lớp `LOP-ENG-01` đang đầy sĩ số (`25/25`). | Chặn ghi danh do lớp đã đầy chỗ. | `Validation 1` trả về `passed = false` (`25/25`). | **PASS** |
+| **Test 3.3** | `BM-05` – `BR09` (`Validation 2` Ghi danh) | Thử ghi danh `HV001` lần thứ 2 vào chính lớp `LOP-THVP-01` mà `HV001` đang học. | Chặn ghi danh trùng lặp trong cùng một lớp học. | `Validation 2` trả về `passed = false` (chặn trùng). | **PASS** |
+| **Test 3.4** | `BM-05` – `BR10` (`Validation 3` Ghi danh) | Thử ghi danh `HV001` (đang học `LOP-ENG-01` ca `CA-246-TOI`) vào lớp khác cũng học ca `CA-246-TOI` trong thời gian giao nhau. | Chặn ghi danh và cảnh báo trùng Ca học cố định với `LOP-ENG-01`. | `Validation 3` trả về `passed = false` (trùng `CA-246-TOI`). | **PASS** |
+| **Test 3.5** | `BM-05` – `BR08..BR10` | Ghi danh `HV002` vào `LOP-THVP-01` (`22/25`, khác ca) $\rightarrow$ sau đó chuyển sang `Bảo lưu`. | Khi ghi danh: xuất `BM-05` & tăng `siso_hientai` (`22 -> 23`); khi `Bảo lưu`: tự động giảm `siso_hientai` (`23 -> 22`). | Sĩ số tăng `+1` khi ghi danh và giảm `-1` chính xác khi `Bảo lưu`. | **PASS** |
+| **Test 4.1** | `BM-02`, `BM-06` – `BR12` | Giảng viên phụ trách lớp (`GV001`) đăng tải thêm file `.mp3` vào buổi 3 `BHL-ENG01-03`. | Lưu tệp mới vào `TAILIEU_BAIHOC` (`makhung = null, mabaihoc = 'BHL-ENG01-03'`). | Đăng tải đa file thành công chuẩn 1NF. | **PASS** |
+| **Test 4.2** | `BM-06` – `BR13` (Tính động `Quá hạn`) | Truy vấn danh sách bài tập `BT-ENG01-03` khi `HV002` chưa có bản ghi trong `BAINOP_HV` và đã qua `hannop`. | Phép nối `GHIDANH LEFT JOIN BAINOP_HV` tự động hiển thị trạng thái **`Quá hạn`** cho `HV002`. | `HV002` hiển thị chính xác trạng thái `Quá hạn`. | **PASS** |
+| **Test 4.3** | `BM-06` – `BR13`, `BR14` | `HV001` nộp lại (ghi đè file v2) cho `BT-THVP01-03` khi `nhanxet_gv === null`; sau đó `GV003` lưu `nhanxet_gv` và `HV001` thử nộp lại lần nữa. | Khi `nhanxet_gv === null`: cho phép nộp lại; sau khi đã có `nhanxet_gv`: khóa nộp lại và báo lỗi `BR14`. | Nộp lại bản v2 thành công trước khi chấm, và chặn ghi đè sau khi giảng viên đã chấm nhận xét. | **PASS** |
+| **Test 4.4** | `BM-07` – `BR15` | Truy vấn đồng thời 03 Báo cáo Thống kê Đào tạo (`BM-07`). | Tính đúng số lượng phiếu tư vấn/chuyển đổi, `Số chỗ trống`, `Tỷ lệ lấp đầy (%)`, Ma trận `Phòng x Ca` và `Tỷ lệ % hoàn thành nộp bài`. | Cả 03 báo cáo thống kê trả về số liệu chính xác 100%. | **PASS** |
