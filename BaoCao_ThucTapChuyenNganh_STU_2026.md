@@ -8,7 +8,7 @@
 ### ĐỀ TÀI:
 # XÂY DỰNG HỆ THỐNG QUẢN LÝ ĐÀO TẠO VÀ HỖ TRỢ HỌC TẬP CHO TRUNG TÂM NGOẠI NGỮ VÀ TIN HỌC VĂN PHÒNG
 
-* **Giảng viên hướng dẫn:** Cô Nguyễn Thị Thanh Xuân
+* **Giảng viên hướng dẫn:** Thạc sĩ Trịnh Thanh Duy
 * **Sinh viên thực hiện:** Phan Lưu Kim Anh
 
 **TP. HỒ CHÍ MINH – NĂM 2026**
@@ -19,13 +19,79 @@
 
 Trong suốt quá trình nghiên cứu, phân tích, thiết kế và triển khai thực hiện Đồ án Thực tập Chuyên ngành với đề tài *"Xây dựng hệ thống quản lý đào tạo và hỗ trợ học tập cho trung tâm ngoại ngữ và tin học văn phòng"*, em đã nhận được sự quan tâm, giảng dạy và chỉ dẫn tận tình từ quý Thầy Cô Khoa Công nghệ Thông tin – Trường Đại học Công nghệ Sài Gòn (STU).
 
-Trước hết, em xin bày tỏ lòng biết ơn sâu sắc đến **Cô Nguyễn Thị Thanh Xuân** – Giảng viên hướng dẫn đã trực tiếp định hướng chuyên môn, rà soát chặt chẽ từng quy tắc nghiệp vụ, cấu trúc mô hình hóa hệ thống và góp ý chi tiết để em hoàn thiện đề tài đúng chuẩn mực khoa học và sát với thực tiễn vận hành tại trung tâm đào tạo.
+Trước hết, em xin bày tỏ lòng biết ơn sâu sắc đến **Thạc sĩ Trịnh Thanh Duy** – Giảng viên hướng dẫn đã trực tiếp định hướng chuyên môn, rà soát chặt chẽ từng quy tắc nghiệp vụ, cấu trúc mô hình hóa hệ thống và góp ý chi tiết để em hoàn thiện đề tài đúng chuẩn mực khoa học và sát với thực tiễn vận hành tại trung tâm đào tạo.
 
 Em cũng xin chân thành cảm ơn quý Thầy Cô trong Khoa Công nghệ Thông tin đã truyền đạt những kiến thức nền tảng và chuyên sâu về Phân tích thiết kế hệ thống thông tin, Hệ quản trị cơ sở dữ liệu, Công nghệ phần mềm và Phát triển ứng dụng Web trong suốt khóa học.
 
 Dù em đã nỗ lực hoàn thiện đầy đủ các phân hệ theo mục tiêu đề ra, song do thời gian và kinh nghiệm thực tế còn hạn chế nên đồ án khó tránh khỏi những thiếu sót nhất định. Em rất mong nhận được những ý kiến đóng góp quý báu từ quý Thầy Cô để tiếp tục hoàn thiện hệ thống tốt hơn.
 
 Em xin trân trọng cảm ơn!
+
+---
+
+## MỤC LỤC
+
+* **PHẦN MỞ ĐẦU**
+  * Trang bìa
+  * Lời cảm ơn
+  * Mục lục
+  * Danh mục hình ảnh và bảng biểu
+* **CHƯƠNG 1. GIỚI THIỆU**
+  * 1.1. Đặt vấn đề và mục tiêu đề tài
+    * 1.1.1. Đặt vấn đề
+    * 1.1.2. Mục tiêu đề tài
+  * 1.2. Những thách thức cần giải quyết
+    * 1.2.1. Thách thức về nghiệp vụ
+    * 1.2.2. Thách thức về công nghệ / kỹ thuật
+  * 1.3. Nội dung và phạm vi thực hiện
+    * 1.3.1. Nội dung thực hiện
+    * 1.3.2. Phạm vi thực hiện
+  * 1.4. Kết quả cần đạt
+* **CHƯƠNG 2. PHƯƠNG PHÁP THỰC HIỆN**
+  * 2.1. Khảo sát các hệ thống tương tự
+    * 2.1.1. Hệ thống thực tế thứ nhất: Phần mềm Quản lý Trung tâm EasyEdu
+    * 2.1.2. Hệ thống thực tế thứ hai: Hệ thống Hỗ trợ Học tập CyberSoft LMS
+    * 2.1.3. Tổng kết đánh giá và bài học rút ra
+  * 2.2. Công nghệ và công cụ sử dụng
+  * 2.3. Phân tích yêu cầu
+    * 2.3.1. Mô tả các tác nhân (Actors) và phân quyền chi tiết
+    * 2.3.2. Các quy trình nghiệp vụ thực tế và Lưu đồ (Flowchart)
+    * 2.3.3. Sơ đồ phân cấp chức năng tổng quát (BFD)
+    * 2.3.4. Sơ đồ Use Case tổng quát và mô tả sơ lược
+* **CHƯƠNG 3. THIẾT KẾ HỆ THỐNG**
+  * 3.1. Mô hình dữ liệu
+    * 3.1.1. Mô hình dữ liệu mức ý niệm (ERD)
+    * 3.1.2. Mô hình dữ liệu mức luận lý / vật lý (Sơ đồ quan hệ các bảng)
+    * 3.1.3. Bảng mô tả chi tiết các thực thể vật lý (16 bảng MySQL chuẩn 3NF)
+  * 3.2. Mô hình xử lý
+    * 3.2.1. Use Case chi tiết và Bảng đặc tả Use Case
+    * 3.2.2. Sơ đồ hoạt động – Activity Diagram (Swimlane)
+    * 3.2.3. Sơ đồ tuần tự – Sequence Diagram
+  * 3.3. Hệ thống màn hình
+    * 3.3.1. Hệ thống màn hình người dùng / khách hàng (Khách tìm hiểu & Học viên)
+    * 3.3.2. Hệ thống màn hình quản trị viên / nhân viên (Giáo vụ, Giảng viên & Quản trị viên)
+
+---
+
+## DANH MỤC HÌNH ẢNH VÀ BẢNG BIỂU
+
+### Danh mục Hình ảnh
+* **Hình 2.1:** Sơ đồ phân cấp chức năng tổng quát (BFD) – 05 nhóm, 17 chức năng
+* **Hình 2.2:** Sơ đồ Use Case tổng quát của hệ thống EngTech Learning
+* **Hình 3.1:** Sơ đồ thực thể – mối kết hợp mức ý niệm (ERD) của hệ thống EngTech Learning
+* **Hình 3.2:** Sơ đồ quan hệ vật lý 16 bảng chuẩn 3NF trên MySQL (`ERD_16Bang_3NF` – `EngTechLearning.drawio`)
+* **Hình 3.3:** Sơ đồ Use Case chi tiết Phân hệ 2 (`UseCase_ChiTiet_PhanHe2` – `EngTechLearning.drawio`)
+* **Hình 3.4:** Sơ đồ hoạt động Activity Swimlane quy trình Điểm danh và Giao – Nộp – Chấm bài tập
+* **Hình 3.5:** Sơ đồ tuần tự chức năng Đăng nhập xác thực SHA-256 và phân luồng RBAC
+* **Hình 3.6:** Sơ đồ tuần tự chức năng Ghi danh xếp lớp đồng bộ tuần tự với MySQL
+
+### Danh mục Bảng biểu
+* **Bảng 1.1:** Tổng hợp đối tượng trực tiếp sử dụng hệ thống và đối tượng liên quan
+* **Bảng 1.2:** Bảng tổng hợp các kết quả cần đạt và tiêu chí đánh giá nghiệm thu
+* **Bảng 2.1:** So sánh các hệ thống tương tự và bài học thiết kế cho EngTech Learning
+* **Bảng 2.2:** Mô tả các tác nhân và phân quyền chi tiết trong hệ thống
+* **Bảng 3.1 – 3.16:** Bảng đặc tả chi tiết 16 thực thể vật lý trong CSDL MySQL (`KHOAHOC` đến `BAINOP_HV`)
+* **Đặc tả 1 – 5 (Mục 3.2.1):** Các bảng đặc tả chi tiết Use Case cốt lõi của hệ thống
 
 ---
 
@@ -413,3 +479,531 @@ flowchart LR
 5. **UC5 – Quản trị Hệ thống và Phân quyền tài khoản:** Phục vụ tất cả 04 vai trò có tài khoản đăng nhập, đổi mật khẩu lần đầu, cập nhật thông tin cá nhân; riêng *Quản trị viên* quản lý nhân sự nội bộ, khóa/mở khóa tài khoản và theo dõi nhật ký kiểm vết.
 
 > *Hướng dẫn vẽ Use Case tổng quát trên Draw.io:* Đặt khung hình chữ nhật lớn ở giữa đại diện cho ranh giới hệ thống (`System Boundary`), chứa 05 hình Oval. Đặt 03 hình người (`Actor`) gồm *Khách tìm hiểu*, *Học viên*, *Giảng viên* bên trái (nối mũi tên đầu rỗng từ *Học viên* trỏ lên *Khách tìm hiểu*), và 02 hình người *Nhân viên Giáo vụ*, *Quản trị viên* bên phải. Các đường liên kết (`Association`) giữa Actor và Use Case dùng nét liền không mũi tên.
+
+---
+
+# CHƯƠNG 3. THIẾT KẾ HỆ THỐNG
+
+## 3.1. Mô hình dữ liệu
+
+### 3.1.1. Mô hình dữ liệu mức ý niệm (ERD)
+
+Trên cơ sở phân tích các yêu cầu chức năng và quy tắc nghiệp vụ tại Chương 2, em thiết kế mô hình thực thể – mối kết hợp mức ý niệm (**ERD – Entity Relationship Diagram**) cho hệ thống **EngTech Learning** gồm **16 thực thể** chia thành **04 cụm dữ liệu nghiệp vụ** liên kết chặt chẽ với nhau:
+
+1. **Cụm 1 – Danh mục đào tạo nền tảng (05 thực thể):** Gồm `KHOAHOC` (02 khóa học chuẩn), `GIAIDOAN_LOTRINH` (phân chia chặng mục tiêu `TOEIC 450+`, `TOEIC 650+` và `Tin học Văn phòng`), `KHUNG_BAIHOC` (cây đề cương chuẩn theo từng buổi), `PHONGHOC` (phân biệt `PHONG_LY_THUYET` và `PHONG_MAY`) và `CAHOC` (khung ngày thứ và giờ học cố định trong tuần). Mối kết hợp `1 - n` từ `KHOAHOC` sang `GIAIDOAN_LOTRINH` và từ `GIAIDOAN_LOTRINH` sang `KHUNG_BAIHOC` cho phép trung tâm chuẩn hóa giáo trình gốc một lần để tái sử dụng cho nhiều khóa mở lớp về sau.
+2. **Cụm 2 – Tài khoản và Hồ sơ nhân sự, học viên (04 thực thể):** Gồm `NGUOIDUNG` đóng vai trò thực thể xác thực trung tâm (lưu chuỗi băm mật khẩu `SHA-256`, vai trò `RBAC` và trạng thái khóa mềm), liên kết `1 - 1` qua khóa ngoại `mand` tới 03 thực thể hồ sơ chuyên biệt là `GIANGVIEN`, `NHANVIEN_GIAOVU` và `HOCVIEN`. Cách tách này giúp dùng chung một cổng đăng nhập duy nhất nhưng vẫn bảo toàn các thuộc tính nghiệp vụ riêng của từng đối tượng (như `chuyenmon`, `bangcap` của Giảng viên hay `UQ_HOCVIEN_EMAIL` của Học viên).
+3. **Cụm 3 – Tuyển sinh, Mở lớp cố định và Ghi danh (03 thực thể):** Thực thể trung tâm `LOPHOC` kết hợp `n - 1` đồng thời với `GIAIDOAN_LOTRINH`, `PHONGHOC`, `CAHOC` và `GIANGVIEN` nhằm cưỡng chế mô hình lớp học cố định *1 Phòng – 1 Ca – 1 Giảng viên*. Thực thể `DANGKY_TUVAN` lưu trữ toàn bộ phiếu tư vấn của khách tìm hiểu và liên kết chuyển đổi sang `HOCVIEN` (`mahv_chuyendoi`) khi hoàn tất đóng học phí. Thực thể giao dịch `GHIDANH` giải quyết mối kết hợp nhiều – nhiều giữa `HOCVIEN` và `LOPHOC`, được kiểm soát bởi `NHANVIEN_GIAOVU`.
+4. **Cụm 4 – Tiến độ buổi học, Học liệu và Rèn luyện bài tập LMS (04 thực thể):** Gồm `BAIHOC_LOP` (sinh tự động theo từng lớp từ `KHUNG_BAIHOC` kèm `ngayhoc_dukien` và `ngayhoc_thucte`), `TAILIEU_BAIHOC` (áp dụng ràng buộc cung loại trừ *Exclusive Arc*: mỗi tệp tài liệu chỉ thuộc về bài học khung gốc **hoặc** thuộc về bài học bổ trợ riêng của một lớp), `BAITAP` (đề bài tập gắn với từng bài học lớp) và `BAINOP_HV` (lưu tệp bài làm, thời điểm nộp, trạng thái đúng hạn/trễ hạn và lời nhận xét chấm bài của giảng viên).
+
+```mermaid
+erDiagram
+    KHOAHOC ||--|{ GIAIDOAN_LOTRINH : "chia_giai_doan"
+    GIAIDOAN_LOTRINH ||--|{ KHUNG_BAIHOC : "co_bai_khung"
+    NGUOIDUNG ||--o| GIANGVIEN : "cap_tk_gv"
+    NGUOIDUNG ||--o| NHANVIEN_GIAOVU : "cap_tk_nv"
+    NGUOIDUNG ||--o| HOCVIEN : "cap_tk_hv"
+    GIAIDOAN_LOTRINH ||--o{ LOPHOC : "mo_lop_theo"
+    PHONGHOC ||--o{ LOPHOC : "bo_tri_tai"
+    CAHOC ||--o{ LOPHOC : "hoc_vao_ca"
+    GIANGVIEN ||--o{ LOPHOC : "phu_trach_day"
+    KHOAHOC ||--o{ DANGKY_TUVAN : "khach_quan_tam"
+    GIAIDOAN_LOTRINH |o--o{ DANGKY_TUVAN : "chon_chang"
+    NHANVIEN_GIAOVU |o--o{ DANGKY_TUVAN : "tiep_nhan_xu_ly"
+    HOCVIEN |o--o{ DANGKY_TUVAN : "chuyen_doi_thanh"
+    HOCVIEN ||--o{ GHIDANH : "dang_ky_hoc"
+    LOPHOC ||--o{ GHIDANH : "tiep_nhan_hv"
+    NHANVIEN_GIAOVU ||--o{ GHIDANH : "xac_nhan_xep_lop"
+    LOPHOC ||--|{ BAIHOC_LOP : "sinh_lich_bai_hoc"
+    KHUNG_BAIHOC |o--o{ BAIHOC_LOP : "ke_thua_noi_dung"
+    KHUNG_BAIHOC |o--o{ TAILIEU_BAIHOC : "hoc_lieu_goc"
+    BAIHOC_LOP |o--o{ TAILIEU_BAIHOC : "hoc_lieu_bo_tro"
+    BAIHOC_LOP ||--o{ BAITAP : "giao_bai_tap"
+    BAITAP ||--o{ BAINOP_HV : "thu_nhan_bai"
+    HOCVIEN ||--o{ BAINOP_HV : "nop_bai_lam"
+```
+*Hình 3.1: Sơ đồ thực thể – mối kết hợp mức ý niệm (ERD) của hệ thống EngTech Learning*
+
+---
+
+### 3.1.2. Mô hình dữ liệu mức luận lý / vật lý (Sơ đồ quan hệ các bảng)
+
+Khi ánh xạ từ mô hình ERD sang mô hình quan hệ vật lý trên hệ quản trị cơ sở dữ liệu **MySQL (`InnoDB`, bảng mã `utf8mb4_unicode_ci`)**, toàn bộ **16 bảng dữ liệu** của cơ sở dữ liệu `engtech_learning` đều đạt **dạng chuẩn 3 (`3NF`)**:
+* **Đạt `1NF`:** Mọi thuộc tính trong cả 16 bảng đều mang giá trị nguyên tố đơn trị, không chứa thuộc tính đa trị hay nhóm lặp.
+* **Đạt `2NF`:** Toàn bộ các thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính của bảng tương ứng (tách bạch bảng danh mục `KHUNG_BAIHOC` khỏi bảng thực thi theo lớp `BAIHOC_LOP`, tách hồ sơ `HOCVIEN` khỏi giao dịch `GHIDANH`).
+* **Đạt `3NF`:** Loại bỏ hoàn toàn các phụ thuộc bắc cầu giữa các thuộc tính không khóa (thông tin tên khóa học, tên phòng, sức chứa, khung giờ ca học, họ tên giảng viên không lưu lặp lại trong bảng `LOPHOC` mà tham chiếu thông qua khóa ngoại `magiaidoan`, `maphong`, `macahoc`, `magv`).
+
+Ngoài hệ thống khóa chính (`PRIMARY KEY`) và khóa ngoại (`FOREIGN KEY`), em thiết lập trực tiếp các ràng buộc toàn vẹn mức vật lý dưới MySQL gồm:
+* Khóa duy nhất: `UQ_KHOAHOC_TEN` (`KHOAHOC.tenkhoahoc`), `UQ_NGUOIDUNG_USERNAME` (`NGUOIDUNG.tendangnhap`), `UQ_HOCVIEN_EMAIL` (`HOCVIEN.email`).
+* Ràng buộc miền giá trị (`CHECK`): `CK_GIAIDOAN_SOBUOI` (`sobuoi > 0`), `CK_PHONGHOC_SUCCHUA` (`succhua > 0`), `CK_LOPHOC_SISO` (`siso_toida > 0 AND siso_hientai >= 0 AND siso_hientai <= siso_toida`), `CK_LOPHOC_NGAY` (`ngayketthuc >= ngaykhaigiang`), `CK_TAILIEU_EXCLUSIVE_ARC` (chỉ nhận một trong hai khóa ngoại `makhung` hoặc `mabaihoc`), `CK_TUVAN_IT_NHAT_1_KENH` (ít nhất một kênh liên hệ khác rỗng) và `CK_BAITAP_HANNOP` (`hannop >= ngaygiao`).
+
+*(Sơ đồ quan hệ vật lý chi tiết 16 bảng kèm đầy đủ kiểu dữ liệu và dây nối khóa ngoại được thể hiện trực quan tại tab **`ERD_16Bang_3NF`** trong tệp thiết kế `EngTechLearning.drawio` – Hình 3.2).*
+
+---
+
+### 3.1.3. Bảng mô tả chi tiết các thực thể vật lý
+
+*Quy ước ký hiệu đánh dấu `x`: **K** = Khóa chính (Primary Key), **U** = Duy nhất (Unique), **M** = Bắt buộc khác rỗng (Mandatory / Not Null), **F** = Khóa ngoại (Foreign Key).*
+
+#### 1. Bảng: `KHOAHOC`
+*Mô tả: Lưu trữ danh mục các khóa học chuẩn đang đào tạo tại trung tâm (Tiếng Anh TOEIC 2 kỹ năng và Tin học Văn phòng).*
+| Thuộc tính | Kiểu dữ liệu | K | U | M | F | Diễn giải |
+| :--- | :--- | :-: | :-: | :-: | :-: | :--- |
+| `makhoahoc` | `varchar(20)` | x | x | x | | Mã định danh khóa học (VD: `KH-TOEIC`, `KH-THVP`) |
+| `tenkhoahoc` | `varchar(150)` | | x | x | | Tên khóa học chuẩn duy nhất trên toàn hệ thống |
+| `hedaotao` | `varchar(30)` | | | x | | Hệ đào tạo (`TIENG_ANH` hoặc `TIN_HOC`) |
+| `mota` | `varchar(500)` | | | | | Mô tả mục tiêu và đối tượng học viên của khóa học |
+| `trangthai` | `varchar(30)` | | | x | | Trạng thái khóa học (`Đang mở` / `Ngưng áp dụng` – Xóa mềm) |
+
+#### 2. Bảng: `GIAIDOAN_LOTRINH`
+*Mô tả: Lưu trữ các chặng lộ trình thuộc từng khóa học (VD: Chặng TOEIC 450+, Chặng TOEIC 650+, Lộ trình Tin học chuẩn).*
+| Thuộc tính | Kiểu dữ liệu | K | U | M | F | Diễn giải |
+| :--- | :--- | :-: | :-: | :-: | :-: | :--- |
+| `magiaidoan` | `varchar(20)` | x | x | x | | Mã định danh giai đoạn / lộ trình học |
+| `makhoahoc` | `varchar(20)` | | | x | x | Khóa ngoại tham chiếu đến `KHOAHOC(makhoahoc)` |
+| `tenlotrinh` | `varchar(150)` | | | x | | Tên giai đoạn lộ trình hiển thị |
+| `loai_phanhe` | `varchar(30)` | | | x | | Phân hệ đào tạo tương ứng với lộ trình |
+| `thutu` | `int` | | | x | | Thứ tự chặng học trong khóa (`1`, `2`...) |
+| `mucdiem_muctieu` | `varchar(30)` | | | | | Chuẩn đầu ra mục tiêu (VD: `450+`, `650+`, `MOS/IC3`) |
+| `sobuoi` | `int` | | | x | | Tổng số buổi học chuẩn của lộ trình (`CHECK sobuoi > 0`) |
+| `trangthai` | `varchar(30)` | | | x | | Trạng thái áp dụng (`Đang áp dụng` / `Ngưng áp dụng`) |
+
+#### 3. Bảng: `KHUNG_BAIHOC`
+*Mô tả: Lưu trữ cây đề cương bài học khung chuẩn theo từng buổi của mỗi giai đoạn lộ trình.*
+| Thuộc tính | Kiểu dữ liệu | K | U | M | F | Diễn giải |
+| :--- | :--- | :-: | :-: | :-: | :-: | :--- |
+| `makhung` | `varchar(30)` | x | x | x | | Mã định danh bài học khung gốc |
+| `magiaidoan` | `varchar(20)` | | | x | x | Khóa ngoại tham chiếu đến `GIAIDOAN_LOTRINH(magiaidoan)` |
+| `buoithu` | `int` | | | x | | Thứ tự buổi học trong khung chương trình |
+| `tenbaihoc` | `varchar(200)` | | | x | | Tiêu đề chuyên đề bài học khung |
+| `kynang_trongtam` | `varchar(50)` | | | x | | Nhóm kỹ năng trọng tâm (`Nghe`, `Đọc`, `Lý thuyết`, `Thực hành`) |
+| `tomtat_noidung` | `varchar(1000)` | | | | | Tóm tắt kiến thức và nội dung giảng dạy chuẩn |
+
+#### 4. Bảng: `PHONGHOC`
+*Mô tả: Lưu trữ danh mục phòng học vật lý cố định và sức chứa tối đa của từng phòng.*
+| Thuộc tính | Kiểu dữ liệu | K | U | M | F | Diễn giải |
+| :--- | :--- | :-: | :-: | :-: | :-: | :--- |
+| `maphong` | `varchar(20)` | x | x | x | | Mã phòng học (VD: `P101`, `P102`, `LAB201`) |
+| `tenphong` | `varchar(100)` | | | x | | Tên phòng học hiển thị |
+| `loaiphong` | `varchar(20)` | | | x | | Loại phòng (`PHONG_LY_THUYET` hoặc `PHONG_MAY`) |
+| `succhua` | `int` | | | x | | Sức chứa tối đa học viên của phòng (`CHECK succhua > 0`) |
+| `trangthai` | `varchar(30)` | | | x | | Trạng thái phòng (`Hoạt động` / `Bảo trì` – Xóa mềm) |
+
+#### 5. Bảng: `CAHOC`
+*Mô tả: Lưu trữ các khung ca học cố định theo cặp ngày trong tuần và khung giờ giảng dạy.*
+| Thuộc tính | Kiểu dữ liệu | K | U | M | F | Diễn giải |
+| :--- | :--- | :-: | :-: | :-: | :-: | :--- |
+| `macahoc` | `varchar(20)` | x | x | x | | Mã ca học cố định (VD: `CA-246-TOI`, `CA-357-TOI`) |
+| `tencahoc` | `varchar(100)` | | | x | | Tên hiển thị ca học |
+| `cacthu` | `varchar(20)` | | | x | | Tổ hợp các thứ trong tuần (`2-4-6`, `3-5-7`, `T7-CN`) |
+| `khunggio` | `varchar(30)` | | | x | | Khung giờ bắt đầu – kết thúc (VD: `18:00 - 19:30`) |
+| `sobuoi_tuan` | `int` | | | x | | Số buổi học mỗi tuần của ca (mặc định `3`) |
+
+#### 6. Bảng: `NGUOIDUNG`
+*Mô tả: Lưu trữ thông tin xác thực đăng nhập tập trung và phân quyền cho 04 vai trò nội bộ.*
+| Thuộc tính | Kiểu dữ liệu | K | U | M | F | Diễn giải |
+| :--- | :--- | :-: | :-: | :-: | :-: | :--- |
+| `mand` | `varchar(20)` | x | x | x | | Mã định danh người dùng hệ thống |
+| `tendangnhap` | `varchar(50)` | | x | x | | Tên tài khoản đăng nhập duy nhất (`UQ_NGUOIDUNG_USERNAME`) |
+| `matkhau_hash` | `varchar(255)` | | | x | | Chuỗi băm mật khẩu một chiều chuẩn `SHA-256` (64 ký tự hex) |
+| `vaitro` | `varchar(30)` | | | x | | Vai trò phân quyền (`QUAN_TRI`, `GIAO_VU`, `GIANG_VIEN`, `HOC_VIEN`) |
+| `trangthai` | `varchar(30)` | | | x | | Trạng thái tài khoản (`Hoạt động` / `Đã khóa` – Khóa mềm) |
+
+#### 7. Bảng: `GIANGVIEN`
+*Mô tả: Lưu trữ hồ sơ lý lịch và tổ chuyên môn của đội ngũ giảng viên đứng lớp.*
+| Thuộc tính | Kiểu dữ liệu | K | U | M | F | Diễn giải |
+| :--- | :--- | :-: | :-: | :-: | :-: | :--- |
+| `magv` | `varchar(20)` | x | x | x | | Mã định danh giảng viên (VD: `GV001`, `GV002`) |
+| `mand` | `varchar(20)` | | | | x | Khóa ngoại tham chiếu đến `NGUOIDUNG(mand)` |
+| `hoten` | `varchar(100)` | | | x | | Họ và tên đầy đủ của giảng viên |
+| `ngaysinh` | `date` | | | | | Ngày tháng năm sinh |
+| `gioitinh` | `varchar(10)` | | | | | Giới tính (`Nam` / `Nữ`) |
+| `sodienthoai` | `varchar(15)` | | | x | | Số điện thoại liên hệ của giảng viên |
+| `email` | `varchar(100)` | | | x | | Địa chỉ Email công tác (hỗ trợ đăng nhập) |
+| `chuyenmon` | `varchar(30)` | | | x | | Tổ chuyên môn giảng dạy (`TIENG_ANH` hoặc `TIN_HOC`) |
+| `bangcap` | `varchar(250)` | | | x | | Chứng chỉ, học vị chuyên môn (VD: `TOEIC 965`, `ThS CNTT`) |
+| `trangthai` | `varchar(30)` | | | x | | Trạng thái công tác (`Đang dạy` / `Tạm nghỉ`) |
+
+#### 8. Bảng: `NHANVIEN_GIAOVU`
+*Mô tả: Lưu trữ hồ sơ nhân viên bộ phận học vụ – tư vấn tuyển sinh tại trung tâm.*
+| Thuộc tính | Kiểu dữ liệu | K | U | M | F | Diễn giải |
+| :--- | :--- | :-: | :-: | :-: | :-: | :--- |
+| `manv_giaovu` | `varchar(20)` | x | x | x | | Mã nhân viên giáo vụ (VD: `NV01`, `NV02`) |
+| `mand` | `varchar(20)` | | | | x | Khóa ngoại tham chiếu đến `NGUOIDUNG(mand)` |
+| `hoten` | `varchar(100)` | | | x | | Họ và tên nhân viên giáo vụ |
+| `sodienthoai` | `varchar(15)` | | | x | | Số điện thoại liên hệ nội bộ |
+| `email` | `varchar(100)` | | | x | | Địa chỉ Email công vụ |
+| `trangthai` | `varchar(30)` | | | x | | Trạng thái làm việc (`Đang làm việc` / `Đã nghỉ`) |
+
+#### 9. Bảng: `HOCVIEN`
+*Mô tả: Lưu trữ hồ sơ cá nhân của học viên chính thức tại trung tâm.*
+| Thuộc tính | Kiểu dữ liệu | K | U | M | F | Diễn giải |
+| :--- | :--- | :-: | :-: | :-: | :-: | :--- |
+| `mahv` | `varchar(20)` | x | x | x | | Mã số học viên tự sinh (VD: `HV001`, `HV002`) |
+| `mand` | `varchar(20)` | | | | x | Khóa ngoại tham chiếu đến `NGUOIDUNG(mand)` |
+| `hoten` | `varchar(100)` | | | x | | Họ và tên học viên |
+| `ngaysinh` | `date` | | | | | Ngày tháng năm sinh |
+| `gioitinh` | `varchar(10)` | | | | | Giới tính (`Nam` / `Nữ`) |
+| `sodienthoai` | `varchar(15)` | | | x | | Số điện thoại liên lạc (cho phép người thân dùng chung SĐT) |
+| `email` | `varchar(100)` | | x | | | Email cá nhân duy nhất dùng nhận & đăng nhập TK (`UQ_HOCVIEN_EMAIL`) |
+| `diachi` | `varchar(250)` | | | | | Địa chỉ cư trú của học viên |
+| `ngaytao` | `date` | | | x | | Ngày khởi tạo hồ sơ học viên |
+
+#### 10. Bảng: `LOPHOC`
+*Mô tả: Lưu trữ thông tin lớp học mở cố định theo Phòng học – Ca học – Giảng viên và kiểm soát sĩ số thực tế.*
+| Thuộc tính | Kiểu dữ liệu | K | U | M | F | Diễn giải |
+| :--- | :--- | :-: | :-: | :-: | :-: | :--- |
+| `malop` | `varchar(20)` | x | x | x | | Mã lớp học duy nhất (VD: `LOP-ENG-01`, `LOP-THVP-01`) |
+| `tenlop` | `varchar(150)` | | | x | | Tên lớp học hiển thị |
+| `magiaidoan` | `varchar(20)` | | | x | x | Khóa ngoại tham chiếu đến `GIAIDOAN_LOTRINH(magiaidoan)` |
+| `maphong` | `varchar(20)` | | | x | x | Khóa ngoại tham chiếu đến `PHONGHOC(maphong)` |
+| `macahoc` | `varchar(20)` | | | x | x | Khóa ngoại tham chiếu đến `CAHOC(macahoc)` |
+| `magv` | `varchar(20)` | | | x | x | Khóa ngoại tham chiếu đến `GIANGVIEN(magv)` |
+| `ngaykhaigiang` | `date` | | | x | | Ngày bắt đầu khai giảng lớp học |
+| `ngayketthuc` | `date` | | | x | | Ngày kết thúc dự kiến (đã tịnh tiến qua các ngày nghỉ Lễ) |
+| `siso_toida` | `int` | | | x | | Sĩ số tối đa cho phép của lớp ($\le$ sức chứa phòng) |
+| `siso_hientai` | `int` | | | x | | Sĩ số học viên đang theo học thực tế (`0 <= siso_hientai <= siso_toida`) |
+| `trangthai` | `varchar(30)` | | | x | | Trạng thái vòng đời lớp (`Đang tuyển sinh`, `Đang học`, `Đã kết thúc`, `Hủy lớp`) |
+
+#### 11. Bảng: `BAIHOC_LOP`
+*Mô tả: Lưu trữ tiến độ buổi học theo ngày dương lịch và nội dung bài học triển khai thực tế của từng lớp.*
+| Thuộc tính | Kiểu dữ liệu | K | U | M | F | Diễn giải |
+| :--- | :--- | :-: | :-: | :-: | :-: | :--- |
+| `mabaihoc` | `varchar(30)` | x | x | x | | Mã bài học / buổi học cụ thể của lớp |
+| `malop` | `varchar(20)` | | | x | x | Khóa ngoại tham chiếu đến `LOPHOC(malop)` |
+| `makhung` | `varchar(30)` | | | | x | Khóa ngoại tham chiếu đến `KHUNG_BAIHOC(makhung)` |
+| `buoithu` | `int` | | | x | | Thứ tự buổi học trong lớp |
+| `ngayhoc_dukien` | `date` | | | x | | Ngày học dự kiến theo lịch cố định (đã trừ ngày Lễ) |
+| `ngayhoc_thucte` | `date` | | | | | Ngày diễn ra buổi học và chốt điểm danh thực tế (`<= UTC+7`) |
+| `tenbaihoc` | `varchar(200)` | | | x | | Tiêu đề chuyên đề bài học của lớp |
+| `kynang_trongtam` | `varchar(50)` | | | x | | Nhóm kỹ năng rèn luyện trọng tâm của buổi |
+| `tomtat_noidung` | `varchar(1000)` | | | | | Nội dung dặn dò / ghi chú giảng dạy hoặc danh sách điểm danh buổi |
+
+#### 12. Bảng: `TAILIEU_BAIHOC`
+*Mô tả: Lưu trữ kho tệp học liệu số (Audio `.mp3`, `.pdf`, `.docx`, `.xlsx`, `.pptx`) gắn với bài khung gốc hoặc bổ trợ riêng cho từng lớp.*
+| Thuộc tính | Kiểu dữ liệu | K | U | M | F | Diễn giải |
+| :--- | :--- | :-: | :-: | :-: | :-: | :--- |
+| `matailieu` | `varchar(30)` | x | x | x | | Mã định danh tệp học liệu |
+| `makhung` | `varchar(30)` | | | | x | Khóa ngoại tham chiếu `KHUNG_BAIHOC(makhung)` (nếu là tài liệu gốc) |
+| `mabaihoc` | `varchar(30)` | | | | x | Khóa ngoại tham chiếu `BAIHOC_LOP(mabaihoc)` (nếu là tài liệu riêng lớp) |
+| `ten_file` | `varchar(200)` | | | x | | Tên tệp tài liệu hiển thị cho giảng viên và học viên |
+| `loai_file` | `varchar(20)` | | | x | | Định dạng tệp (`MP3`, `PDF`, `DOCX`, `XLSX`, `PPTX`) |
+| `duongdan_file` | `varchar(300)` | | | x | | Đường dẫn tĩnh an toàn tới tệp trên máy chủ (`/files/...` hoặc `/uploads/...`) |
+| `ngaytao` | `datetime` | | | x | | Thời điểm đăng tải học liệu lên hệ thống |
+
+#### 13. Bảng: `GHIDANH`
+*Mô tả: Lưu trữ giao dịch xếp lớp chính thức của học viên, phục vụ kiểm soát sĩ số, chuyển/hủy lớp và thôi học.*
+| Thuộc tính | Kiểu dữ liệu | K | U | M | F | Diễn giải |
+| :--- | :--- | :-: | :-: | :-: | :-: | :--- |
+| `maghidanh` | `varchar(20)` | x | x | x | | Mã phiếu ghi danh (VD: `GD-2026-0120`) |
+| `ngaydangky` | `date` | | | x | | Ngày lập phiếu ghi danh xếp lớp |
+| `mahv` | `varchar(20)` | | | x | x | Khóa ngoại tham chiếu đến `HOCVIEN(mahv)` |
+| `malop` | `varchar(20)` | | | x | x | Khóa ngoại tham chiếu đến `LOPHOC(malop)` |
+| `manv_giaovu` | `varchar(20)` | | | x | x | Khóa ngoại tham chiếu nhân viên thực hiện `NHANVIEN_GIAOVU(manv_giaovu)` |
+| `trangthai` | `varchar(30)` | | | x | | Trạng thái học tập (`Đang học`, `Đã chuyển lớp`, `Đã hủy`, `Thôi học`) |
+| `ghichu` | `varchar(250)` | | | | | Ghi chú nghiệp vụ khi ghi danh, chuyển lớp hoặc thôi học |
+
+#### 14. Bảng: `DANGKY_TUVAN`
+*Mô tả: Lưu trữ hàng đợi phiếu đăng ký tư vấn từ cổng công khai và lịch sử liên hệ chuyển đổi thành học viên.*
+| Thuộc tính | Kiểu dữ liệu | K | U | M | F | Diễn giải |
+| :--- | :--- | :-: | :-: | :-: | :-: | :--- |
+| `maphieu` | `varchar(20)` | x | x | x | | Mã phiếu đăng ký tư vấn tự sinh (VD: `TV-2026-008`) |
+| `ngaygui` | `datetime` | | | x | | Thời điểm khách gửi yêu cầu tư vấn trên Web |
+| `hoten` | `varchar(100)` | | | x | | Họ tên người đăng ký tư vấn |
+| `sodienthoai` | `varchar(15)` | | | | | Số điện thoại liên hệ (ràng buộc ít nhất 1 kênh liên lạc khác `NULL`) |
+| `email` | `varchar(100)` | | | | | Địa chỉ Email của khách tìm hiểu |
+| `facebook_zalo` | `varchar(150)` | | | | | Liên kết Facebook hoặc số Zalo của khách |
+| `nhucau` | `varchar(100)` | | | x | | Nhóm nhu cầu cần tư vấn (lộ trình, lịch khai giảng, học phí...) |
+| `makhoahoc_quantam` | `varchar(20)` | | | x | x | Khóa ngoại tham chiếu đến `KHOAHOC(makhoahoc)` |
+| `magiaidoan_quantam` | `varchar(20)` | | | | x | Khóa ngoại tham chiếu đến `GIAIDOAN_LOTRINH(magiaidoan)` |
+| `noidung_cauhoi` | `varchar(1000)` | | | | | Nội dung câu hỏi hoặc khung giờ rảnh khách ghi chú |
+| `trangthai` | `varchar(30)` | | | x | | Trạng thái xử lý phiếu (`Chờ liên lạc` / `Đã liên lạc`) |
+| `manv_giaovu` | `varchar(20)` | | | | x | Khóa ngoại nhân viên tiếp nhận `NHANVIEN_GIAOVU(manv_giaovu)` |
+| `kenh_lienlac` | `varchar(30)` | | | | | Kênh đã liên hệ thực tế (`Zalo`, `SĐT`, `Email`, `Facebook`) |
+| `ngaylienlac` | `datetime` | | | | | Thời điểm nhân viên giáo vụ phản hồi khách |
+| `ghichu_tuvan` | `varchar(1000)` | | | | | Kết quả tư vấn và xác nhận chuyển khoản học phí |
+| `mahv_chuyendoi` | `varchar(20)` | | | | x | Khóa ngoại tham chiếu `HOCVIEN(mahv)` sau khi đã cấp tài khoản |
+
+#### 15. Bảng: `BAITAP`
+*Mô tả: Lưu trữ danh mục đề bài tập rèn luyện theo từng bài học của lớp và nhóm kỹ năng đánh giá.*
+| Thuộc tính | Kiểu dữ liệu | K | U | M | F | Diễn giải |
+| :--- | :--- | :-: | :-: | :-: | :-: | :--- |
+| `mabaitap` | `varchar(20)` | x | x | x | | Mã định danh bài tập rèn luyện |
+| `mabaihoc` | `varchar(30)` | | | x | x | Khóa ngoại tham chiếu đến `BAIHOC_LOP(mabaihoc)` |
+| `tenbaitap` | `varchar(200)` | | | x | | Tiêu đề bài tập giao về nhà |
+| `loai_baitap` | `varchar(100)` | | | x | | Nhóm kỹ năng đánh giá (`Listening`, `Reading`, `Lý thuyết`, `Thực hành`) |
+| `noidung_yeucau` | `varchar(1000)` | | | x | | Mô tả hướng dẫn làm bài và tiêu chí chấm |
+| `file_debai` | `varchar(255)` | | | | | Đường dẫn tệp đề bài đính kèm ($\le 25\text{MB}$) |
+| `ngaygiao` | `datetime` | | | x | | Thời điểm giảng viên công bố bài tập |
+| `hannop` | `datetime` | | | x | | Thời hạn chót nộp bài (`CHECK hannop >= ngaygiao`) |
+
+#### 16. Bảng: `BAINOP_HV`
+*Mô tả: Lưu trữ tệp bài làm trực tuyến của học viên, trạng thái hạn nộp, điểm số và nhận xét chi tiết của giảng viên.*
+| Thuộc tính | Kiểu dữ liệu | K | U | M | F | Diễn giải |
+| :--- | :--- | :-: | :-: | :-: | :-: | :--- |
+| `mabainop` | `varchar(20)` | x | x | x | | Mã định danh lượt nộp bài của học viên |
+| `mabaitap` | `varchar(20)` | | | x | x | Khóa ngoại tham chiếu đến `BAITAP(mabaitap)` |
+| `mahv` | `varchar(20)` | | | x | x | Khóa ngoại tham chiếu đến `HOCVIEN(mahv)` |
+| `ngaynop` | `datetime` | | | x | | Thời điểm học viên tải bài làm lên máy chủ (`UTC+7`) |
+| `file_bailam` | `varchar(255)` | | | x | | Đường dẫn tệp bài làm của học viên ($\le 10\text{MB}$) |
+| `ghichu_nop` | `varchar(500)` | | | | | Ghi chú hoặc câu hỏi của học viên gửi kèm bài làm |
+| `trangthai_nop` | `varchar(30)` | | | x | | Trạng thái bài nộp (`Đúng hạn`, `Trễ hạn`, `Đã chấm`) |
+| `nhanxet_gv` | `varchar(2000)` | | | | | Điểm số thang `0,0 – 10,0` và lời nhận xét sửa lỗi của giảng viên |
+| `ngaynhanxet` | `datetime` | | | | | Thời điểm giảng viên hoàn tất chấm và khóa nộp đè |
+
+---
+
+## 3.2. Mô hình xử lý
+
+### 3.2.1. Use Case chi tiết và Bảng đặc tả Use Case
+
+#### a) Sơ đồ phân rã Use Case chi tiết Phân hệ 2 (Mở lớp cố định, Tư vấn & Ghi danh)
+Phân hệ 2 là phân hệ điều phối học vụ cốt lõi nhất của trung tâm, sử dụng quan hệ `<<include>>` cho các bước kiểm tra ràng buộc bắt buộc (kiểm tra 4 bước mở lớp, sinh lịch buổi học, kiểm tra 3 bước ghi danh, tra cứu SĐT) và quan hệ `<<extend>>` cho các luồng nghiệp vụ mở rộng theo điều kiện (gửi phiếu tư vấn từ lịch lớp, xác nhận chuyển khoản cấp tài khoản Email, chuyển/hủy lớp, cập nhật thôi học):
+
+```mermaid
+flowchart LR
+    Guest(("Khách tìm hiểu"))
+    Student(("Học viên"))
+    Staff(("Nhân viên Giáo vụ"))
+    Student -->|"<<generalization>>"| Guest
+
+    subgraph PH2["Phân hệ 2: Mở lớp cố định, Tư vấn & Ghi danh"]
+        UC21(["UC2.1. Mở lớp cố định & Vận hành trạng thái"])
+        UC22(["UC2.2. Tra cứu lịch mở lớp & Gửi đăng ký tư vấn"])
+        UC23(["UC2.3. Tiếp nhận, Tư vấn & Cấp tài khoản Email"])
+        UC24(["UC2.4. Ghi danh xếp lớp, Đổi/Hủy & Thôi học"])
+
+        INC_4B(["Kiểm tra 4 bước mở lớp"])
+        INC_SINH(["Sinh Bài học & Lịch buổi học"])
+        EXT_KG(["Khai giảng / Dời ngày / Hủy lớp"])
+        EXT_DOI(["Đổi Phòng/GV & Đóng lớp"])
+
+        INC_LOC(["Lọc lớp Đang tuyển sinh"])
+        EXT_TV(["Gửi phiếu tư vấn"])
+
+        INC_CHO(["Lọc phiếu Chờ liên lạc"])
+        EXT_CK(["Xác nhận CK & Tạo TK Email"])
+
+        INC_SDT(["Tra cứu SĐT (HVxxx/HVyyy)"])
+        INC_3B(["Kiểm tra 3 bước ghi danh"])
+        EXT_HUY(["Đổi / Hủy lớp trước khai giảng"])
+        EXT_THOI(["Cập nhật Thôi học giữa khóa"])
+
+        UC21 -.->|"<<include>>"| INC_4B
+        UC21 -.->|"<<include>>"| INC_SINH
+        EXT_KG -.->|"<<extend>>"| UC21
+        EXT_DOI -.->|"<<extend>>"| UC21
+
+        UC22 -.->|"<<include>>"| INC_LOC
+        EXT_TV -.->|"<<extend>>"| UC22
+
+        UC23 -.->|"<<include>>"| INC_CHO
+        EXT_CK -.->|"<<extend>>"| UC23
+
+        UC24 -.->|"<<include>>"| INC_SDT
+        UC24 -.->|"<<include>>"| INC_3B
+        EXT_HUY -.->|"<<extend>>"| UC24
+        EXT_THOI -.->|"<<extend>>"| UC24
+    end
+
+    Guest --- UC22
+    Staff --- UC21
+    Staff --- UC23
+    Staff --- UC24
+```
+*Hình 3.3: Sơ đồ Use Case chi tiết Phân hệ 2 (tương ứng tab `UseCase_ChiTiet_PhanHe2` trong `EngTechLearning.drawio`)*
+
+#### b) Bảng đặc tả chi tiết các Use Case cốt lõi
+
+##### Đặc tả 1: Use Case `UC2.1` – Mở lớp học cố định và kiểm tra xung đột 4 bước
+| Thành phần | Nội dung chi tiết |
+| :--- | :--- |
+| **Tên Use Case** | Mở lớp học cố định và vận hành trạng thái lớp (`UC2.1`) |
+| **Tác nhân (Actor)** | Nhân viên Giáo vụ |
+| **Mục tiêu / Mô tả** | Khởi tạo lớp học mới gắn cố định `Phòng học – Ca học – Giảng viên`, tự động chặn mọi xung đột lịch/loại phòng/chuyên môn và sinh lịch bài học của lớp đã trừ ngày nghỉ Lễ. |
+| **Điều kiện tiên quyết (Pre-conditions)** | Nhân viên Giáo vụ đã đăng nhập hợp lệ (`vaitro = 'GIAO_VU'`); các danh mục `GIAIDOAN_LOTRINH`, `PHONGHOC`, `CAHOC` và `GIANGVIEN` đã có dữ liệu hoạt động. |
+| **Kết quả sau (Post-conditions)** | Thành công: Bản ghi mới được thêm vào `LOPHOC` (`trangthai = 'Đang tuyển sinh'`, `siso_hientai = 0`) và danh sách buổi học tương ứng được sinh tự động vào `BAIHOC_LOP`. Thất bại: CSDL không thay đổi, hiển thị nguyên nhân xung đột. |
+| **Luồng sự kiện chính** | 1. Nhân viên Giáo vụ mở màn hình *Mở lớp học cố định* và nhập thông tin: Mã lớp, Tên lớp, Giai đoạn lộ trình, Phòng học, Ca học, Giảng viên, Ngày khai giảng và Sĩ số tối đa.<br>2. Nhân viên Giáo vụ nhấn xác nhận mở lớp.<br>3. Hệ thống thực thi `<<include>>` **Kiểm tra 4 bước mở lớp**: (1) Khóa Tin học bắt buộc dùng `PHONG_MAY`; (2) `siso_toida <= PHONGHOC.succhua`; (3) `GIANGVIEN.chuyenmon` khớp hệ đào tạo của khóa học; (4) Không trùng `maphong` hoặc `magv` trong cùng `macahoc` với các lớp đang mở trong khoảng ngày giao nhau.<br>4. Hệ thống đối chiếu danh sách ngày nghỉ Lễ dương lịch để tính `ngayketthuc` dự kiến.<br>5. Hệ thống lưu bản ghi `LOPHOC` và thực thi `<<include>>` sao chép đề cương từ `KHUNG_BAIHOC` sang `BAIHOC_LOP` trong cùng một Transaction MySQL, sau đó thông báo thành công. |
+| **Luồng thay thế / Ngoại lệ** | - 3a. Khóa Tin học chọn nhầm `PHONG_LY_THUYET` $\rightarrow$ Hệ thống từ chối lưu và yêu cầu đổi sang Phòng Máy tính.<br>- 3b. Sĩ số tối đa vượt sức chứa phòng hoặc Giảng viên trái chuyên môn $\rightarrow$ Hệ thống báo lỗi chi tiết tại trường tương ứng.<br>- 3c. Trùng Phòng hoặc Giảng viên cùng Ca học $\rightarrow$ Hệ thống hiển thị mã lớp đang chiếm lịch để Giáo vụ đổi ca/phòng/ngày khai giảng. |
+
+##### Đặc tả 2: Use Case `UC2.3` – Tiếp nhận tư vấn, xác nhận chuyển khoản và cấp tài khoản Học viên theo Email
+| Thành phần | Nội dung chi tiết |
+| :--- | :--- |
+| **Tên Use Case** | Tiếp nhận phiếu tư vấn, xác nhận chuyển khoản và cấp tài khoản Học viên (`UC2.3`) |
+| **Tác nhân (Actor)** | Nhân viên Giáo vụ (tiếp nhận phiếu từ Khách tìm hiểu ở `UC2.2`) |
+| **Mục tiêu / Mô tả** | Xử lý hàng đợi phiếu `Chờ liên lạc`, lưu lịch sử tư vấn lộ trình và thực hiện chuyển đổi nguyên tử từ phiếu tư vấn sang hồ sơ Học viên + Tài khoản đăng nhập + Phiếu ghi danh khi khách đã đóng học phí. |
+| **Điều kiện tiên quyết (Pre-conditions)** | Tồn tại phiếu trong bảng `DANGKY_TUVAN`; Nhân viên Giáo vụ đã đăng nhập vào hệ thống. |
+| **Kết quả sau (Post-conditions)** | Thành công: Cập nhật đồng bộ 05 bảng (`NGUOIDUNG`, `HOCVIEN`, `GHIDANH`, `LOPHOC`, `DANGKY_TUVAN`) trong một giao dịch tuần tự. Thất bại: Toàn bộ 05 bảng giữ nguyên trạng thái ban đầu. |
+| **Luồng sự kiện chính** | 1. Nhân viên Giáo vụ lọc danh sách phiếu `Chờ liên lạc`, liên hệ khách qua Zalo/SĐT để tư vấn lộ trình và học phí.<br>2. Nhân viên Giáo vụ nhập nội dung `ghichu_tuvan`, chọn kênh liên lạc và cập nhật trạng thái phiếu sang `Đã liên lạc`.<br>3. Khi khách hoàn tất chuyển khoản học phí, Giáo vụ tích xác nhận *Đã nhận chuyển khoản*, kiểm tra SĐT, nhập Email cá nhân của học viên và chọn lớp đích còn chỗ trống.<br>4. Hệ thống kiểm tra: phiếu chưa từng chuyển đổi (`mahv_chuyendoi IS NULL`), Email chưa trùng trong `HOCVIEN` (`UQ_HOCVIEN_EMAIL`) và lớp đích thỏa `siso_hientai < siso_toida`.<br>5. Hệ thống sinh tài khoản `NGUOIDUNG` (mật khẩu `123456` băm `SHA-256`, `vaitro = 'HOC_VIEN'`), tạo hồ sơ `HOCVIEN`, tạo phiếu `GHIDANH` (`Đang học`), cộng `siso_hientai + 1` ở `LOPHOC` và gán `mahv_chuyendoi` vào phiếu `DANGKY_TUVAN`. |
+| **Luồng thay thế / Ngoại lệ** | - 2a. Bỏ trống `ghichu_tuvan` khi bấm xác nhận đã liên lạc $\rightarrow$ Hệ thống yêu cầu nhập kết quả tư vấn.<br>- 4a. Phiếu đã có `mahv_chuyendoi` $\rightarrow$ Chặn tạo trùng học viên lần hai.<br>- 4b. Trùng Email với học viên cũ $\rightarrow$ Từ chối tạo mới và hướng dẫn chuyển sang chức năng Ghi danh xếp lớp bằng mã `HVxxx` hiện có.<br>- 4c. Trùng SĐT nhưng khác Email (anh chị em dùng chung SĐT phụ huynh) $\rightarrow$ Cho phép tạo mã `HVyyy` mới kèm thông báo cảnh báo để Giáo vụ đối chiếu. |
+
+##### Đặc tả 3: Use Case `UC2.4` – Ghi danh xếp lớp (3 bước kiểm tra), Đổi/Hủy lớp và Cập nhật Thôi học
+| Thành phần | Nội dung chi tiết |
+| :--- | :--- |
+| **Tên Use Case** | Ghi danh xếp lớp, chuyển/hủy lớp và cập nhật thôi học (`UC2.4`) |
+| **Tác nhân (Actor)** | Nhân viên Giáo vụ |
+| **Mục tiêu / Mô tả** | Xếp học viên vào lớp học cố định đảm bảo không vượt sĩ số và không trùng ca học cá nhân; quản lý biến động chuyển lớp, hủy ghi danh trước khai giảng hoặc thôi học giữa khóa. |
+| **Điều kiện tiên quyết (Pre-conditions)** | Nhân viên Giáo vụ đã đăng nhập; hồ sơ `HOCVIEN` và lớp `LOPHOC` đã tồn tại trên hệ thống. |
+| **Kết quả sau (Post-conditions)** | Phiếu `GHIDANH` được ghi nhận/cập nhật trạng thái và cột `LOPHOC.siso_hientai` luôn khớp chính xác với tổng số bản ghi `GHIDANH` có trạng thái `Đang học` của lớp đó. |
+| **Luồng sự kiện chính** | 1. Nhân viên Giáo vụ tra cứu học viên theo SĐT/Mã `HVxxx` và chọn lớp cần xếp.<br>2. Hệ thống thực thi `<<include>>` **Kiểm tra 3 bước ghi danh**: (1) Lớp đang mở và `siso_hientai < siso_toida`; (2) Học viên chưa có phiếu `Đang học` trong chính lớp đó; (3) Học viên không có lớp `Đang học` nào khác bị trùng `macahoc` trong khoảng thời gian giao nhau.<br>3. Giáo vụ nhấn xác nhận ghi danh.<br>4. Yêu cầu được đưa qua hàng đợi tuần tự `writeQueue` trên `server/`, thực thi `BEGIN TRANSACTION ... COMMIT` trên MySQL để thêm `GHIDANH`, đồng bộ lại `siso_hientai` và hiển thị mẫu Phiếu ghi danh để in. |
+| **Luồng thay thế / Ngoại lệ** | - 2a. Lớp vừa đầy chỗ hoặc học viên bị trùng ca học $\rightarrow$ Chặn ghi danh và hiển thị rõ mã lớp gây xung đột.<br>- 4a (`<<extend>>` Hủy/Chuyển lớp trước khai giảng) $\rightarrow$ Đổi trạng thái phiếu cũ sang `Đã hủy`/`Đã chuyển lớp`, hoàn trả `-1` sĩ số cho lớp cũ.<br>- 4b (`<<extend>>` Thôi học giữa khóa) $\rightarrow$ Cập nhật phiếu sang `Thôi học`, giảm `siso_hientai` và tự động ẩn học viên khỏi danh sách điểm danh các buổi còn lại. |
+
+##### Đặc tả 4: Use Case `UC3.2 & UC3.4` – Điểm danh buổi học, Nộp bài và Chấm nhận xét hai kỹ năng
+| Thành phần | Nội dung chi tiết |
+| :--- | :--- |
+| **Tên Use Case** | Điểm danh chuyên cần theo buổi và Giao – Nộp – Chấm bài tập rèn luyện (`UC3.2` – `UC3.5`) |
+| **Tác nhân (Actor)** | Giảng viên, Nhân viên Giáo vụ, Học viên |
+| **Mục tiêu / Mô tả** | Kiểm soát chuyên cần theo mốc thời gian thực `UTC+7` (cảnh báo vắng $>20\%$) và khép kín chu trình đăng học liệu, giao bài, nộp bài trực tuyến và chấm điểm – nhận xét theo hai nhóm kỹ năng. |
+| **Điều kiện tiên quyết (Pre-conditions)** | Lớp đang ở trạng thái `Đang học`; Giảng viên được phân công phụ trách lớp và Học viên có phiếu `GHIDANH` hợp lệ tại lớp đó. |
+| **Kết quả sau (Post-conditions)** | Trạng thái chuyên cần buổi học, tệp học liệu (`TAILIEU_BAIHOC`), đề bài (`BAITAP`) và kết quả chấm bài (`BAINOP_HV`) được lưu bền vững vào CSDL. |
+| **Luồng sự kiện chính** | 1. **Điểm danh:** Giảng viên/Giáo vụ mở thẻ lớp, chọn buổi có ngày học $\le$ ngày hiện tại (`UTC+7`); hệ thống ẩn học viên `Thôi học`, tích sẵn `Có mặt`, cho phép đánh dấu `Vắng`, lưu kết quả và bật cảnh báo đỏ nếu học viên vắng $> 20\%$ tổng số buổi.<br>2. **Giao bài:** Giảng viên chọn bài học lớp, tải tệp đề bài ($\le 25\text{MB}$), chọn nhóm kỹ năng và đặt hạn nộp `hannop > ngaygiao`.<br>3. **Nộp bài:** Học viên đăng nhập, nghe Audio `.mp3` / tải tài liệu và nộp tệp bài làm ($\le 10\text{MB}$); hệ thống đối chiếu giờ máy chủ `UTC+7` để gắn nhãn `Đúng hạn` hoặc `Trễ hạn`.<br>4. **Chấm bài:** Giảng viên tải bài làm, chấm điểm thang `0,0 – 10,0` kèm nhận xét chi tiết $\rightarrow$ Hệ thống chuyển trạng thái sang `Đã chấm`, khóa quyền nộp đè và tính lại Điểm trung bình hai nhóm kỹ năng. |
+| **Luồng thay thế / Ngoại lệ** | - 1a. Chọn điểm danh buổi học có ngày lớn hơn ngày hiện tại (`UTC+7`) $\rightarrow$ Hệ thống khóa thao tác điểm danh.<br>- 3a. Tệp tải lên sai định dạng (`.exe`, `.sh`, `.js`...) hoặc vượt dung lượng cho phép $\rightarrow$ Backend `/api/upload` từ chối ngay lập tức.<br>- 3b. Học viên nộp lại bài khi chưa quá hạn và giảng viên chưa chấm $\rightarrow$ Cho phép nộp đè bản mới nhất; nếu đã chấm điểm $\rightarrow$ Khóa nút nộp đè. |
+
+##### Đặc tả 5: Use Case `UC5.1` – Đăng nhập xác thực SHA-256 và Phân luồng theo vai trò (RBAC)
+| Thành phần | Nội dung chi tiết |
+| :--- | :--- |
+| **Tên Use Case** | Đăng nhập xác thực tập trung và phân luồng giao diện RBAC (`UC5.1`) |
+| **Tác nhân (Actor)** | Học viên, Giảng viên, Nhân viên Giáo vụ, Quản trị viên |
+| **Mục tiêu / Mô tả** | Xác thực an toàn thông qua một cổng đăng nhập duy nhất hỗ trợ cả Email cá nhân lẫn Mã định danh (`NVxxx`, `GVxxx`, `HVxxx`) và điều hướng đúng không gian làm việc. |
+| **Điều kiện tiên quyết (Pre-conditions)** | Người dùng đã được cấp tài khoản trong bảng `NGUOIDUNG`. |
+| **Kết quả sau (Post-conditions)** | Khởi tạo phiên đăng nhập hợp lệ theo đúng `vaitro` và tải dữ liệu tương ứng phạm vi quyền hạn. |
+| **Luồng sự kiện chính** | 1. Người dùng nhập Email cá nhân (hoặc tên đăng nhập / mã hồ sơ) và mật khẩu tại màn hình Đăng nhập.<br>2. Tầng `client/` gửi yêu cầu `POST /api/auth/login` xuống `server/`.<br>3. Tầng `server/` tra cứu tài khoản trong `NGUOIDUNG` (hoặc ánh xạ từ Email/mã hồ sơ trong `HOCVIEN`, `GIANGVIEN`, `NHANVIEN_GIAOVU`), kiểm tra `trangthai = 'Hoạt động'` và băm mật khẩu nhập vào bằng `SHA-256` để so khớp với `matkhau_hash`.<br>4. Nếu `vaitro = 'HOC_VIEN'`, `server/` kiểm tra thêm học viên phải có ít nhất 01 phiếu `GHIDANH` khác `Đã hủy`.<br>5. Hệ thống trả về thông tin phiên và điều hướng tự động vào đúng giao diện của vai trò tương ứng; nếu mật khẩu vẫn là mặc định `123456` thì hiển thị cảnh báo nhắc đổi mật khẩu ngay đầu màn hình. |
+| **Luồng thay thế / Ngoại lệ** | - 3a. Tài khoản không tồn tại hoặc sai mật khẩu $\rightarrow$ Trả về thông báo lỗi xác thực, không tiết lộ chi tiết nhạy cảm.<br>- 3b. Tài khoản có `trangthai = 'Đã khóa'` (Soft Delete) $\rightarrow$ Chặn đăng nhập và thông báo liên hệ Quản trị viên.<br>- 4a. Tài khoản Học viên chưa được xếp vào lớp học nào $\rightarrow$ Từ chối cho vào cổng học tập và hướng dẫn liên hệ Giáo vụ. |
+
+---
+
+### 3.2.2. Sơ đồ hoạt động – Activity Diagram (Swimlane)
+
+Sơ đồ hoạt động chia **03 làn bơi (Swimlane)** gồm *Giảng viên / Giáo vụ*, *Hệ thống Server & MySQL* và *Học viên* (Hình 3.4 – khớp với tab `Activity_DiemDanh_BaiTap` trong `EngTechLearning.drawio`) mô tả luồng phối hợp khép kín từ điểm danh buổi học đến giao, nộp và chấm bài tập rèn luyện:
+
+```mermaid
+flowchart TD
+    subgraph L1["Làn 1: Giảng viên / Nhân viên Giáo vụ"]
+        A1(["Bắt đầu"]) --> A2["Mở thẻ Lớp học phụ trách & bấm Điểm Danh"]
+        A5["Đánh dấu học viên Vắng (nếu có) & bấm Lưu"]
+        A7["Đăng học liệu & Giao bài tập (<= 25MB)"]
+        A12["Chấm điểm (0-10) & Ghi nhận xét sửa lỗi"]
+    end
+
+    subgraph L2["Làn 2: Hệ thống Server & MySQL"]
+        A3{"Ngày buổi học <= UTC+7?"}
+        A4["Ẩn HV Thôi học & tích sẵn Có mặt"]
+        A3_ERR["Khóa điểm danh buổi tương lai"] --> Z_ERR(["Kết thúc"])
+        A6["Lưu chuyên cần & Cảnh báo nếu HV vắng > 20%"]
+        A10{"Nộp trước hạn & Chưa chấm?"}
+        A11A["Lưu bài nộp Đúng hạn (Cho phép nộp đè)"]
+        A11B["Lưu bài nộp & Gắn nhãn Trễ hạn"]
+        A13["Cập nhật BAINOP_HV, Khóa nộp đè & Tính ĐTB 2 kỹ năng"]
+    end
+
+    subgraph L3["Làn 3: Học viên"]
+        A8["Đăng nhập bằng Email cá nhân"]
+        A9["Nghe Audio MP3, Tải tài liệu & Nộp bài làm (<= 10MB)"]
+        A14["Xem điểm, lời nhận xét của GV & Tiến độ cá nhân"] --> Z_END(["Kết thúc"])
+    end
+
+    A2 --> A3
+    A3 -- "Hợp lệ" --> A4 --> A5 --> A6 --> A7 --> A8 --> A9 --> A10
+    A3 -- "Chưa tới ngày" --> A3_ERR
+    A10 -- "Đúng hạn" --> A11A --> A12
+    A10 -- "Sau hạn" --> A11B --> A12
+    A12 --> A13 --> A14
+```
+*Hình 3.4: Sơ đồ hoạt động (Activity Swimlane) quy trình Điểm danh và Giao – Nộp – Chấm bài tập*
+
+---
+
+### 3.2.3. Sơ đồ tuần tự – Sequence Diagram
+
+Em thiết kế **02 sơ đồ tuần tự** tuân thủ chặt chẽ kiến trúc 4 thành phần (*Actor $\rightarrow$ Boundary `client/` $\rightarrow$ Controller `server/` $\rightarrow$ Entity/Database `MySQL`*), tương ứng với tab `Sequence_DangNhap_GhiDanh` trong tệp `EngTechLearning.drawio`:
+
+#### a) Sơ đồ tuần tự 1: Đăng nhập xác thực `SHA-256` và phân luồng RBAC
+```mermaid
+sequenceDiagram
+    autonumber
+    actor U as Người dùng
+    participant UI as Boundary: client/ LoginPage
+    participant API as Controller: server/ /api/auth/login
+    participant DB as Database: MySQL (NGUOIDUNG, GHIDANH)
+
+    U->>UI: Nhập Email / Mã định danh & Mật khẩu
+    UI->>API: POST /api/auth/login { tendangnhap, matkhau }
+    API->>DB: SELECT tài khoản theo tendangnhap / Email hồ sơ
+    DB-->>API: Bản ghi NGUOIDUNG (matkhau_hash, vaitro, trangthai)
+    API->>API: Băm SHA-256(matkhau) & so khớp matkhau_hash
+    alt Sai mật khẩu hoặc trangthai = 'Đã khóa'
+        API-->>UI: { success: false, message: "Lỗi xác thực / Đã khóa" }
+        UI-->>U: Hiển thị thông báo từ chối đăng nhập
+    else Vai trò HOC_VIEN chưa có phiếu GHIDANH hợp lệ
+        API->>DB: SELECT * FROM GHIDANH WHERE mahv = ? AND trangthai <> 'Đã hủy'
+        DB-->>API: 0 bản ghi hợp lệ
+        API-->>UI: { success: false, message: "Chưa được xếp lớp" }
+        UI-->>U: Thông báo liên hệ Giáo vụ để xếp lớp
+    else Xác thực hợp lệ
+        API-->>UI: { success: true, user, db }
+        UI->>UI: Khởi tạo Session & điều hướng theo vaitro (RBAC)
+        UI-->>U: Mở đúng không gian làm việc của vai trò
+    end
+```
+*Hình 3.5: Sơ đồ tuần tự chức năng Đăng nhập xác thực SHA-256 và phân luồng RBAC*
+
+#### b) Sơ đồ tuần tự 2: Ghi danh xếp lớp tuần tự qua `writeQueue` và Transaction MySQL
+```mermaid
+sequenceDiagram
+    autonumber
+    actor Staff as Nhân viên Giáo vụ
+    participant UI as Boundary: client/ EnrollmentPage
+    participant API as Controller: server/ /api/db (writeQueue)
+    participant DB as Database: MySQL (LOPHOC, GHIDANH)
+
+    Staff->>UI: Chọn Học viên (HVxxx) & Lớp học rồi nhấn Xác nhận
+    UI->>UI: Kiểm tra nhanh 3 bước ghi danh (Chỗ trống, Trùng lớp, Trùng ca)
+    UI->>API: POST /api/db (Payload cập nhật GHIDANH + LOPHOC)
+    API->>API: Đưa yêu cầu vào hàng đợi tuần tự writeQueue
+    API->>DB: BEGIN TRANSACTION
+    API->>DB: INSERT bản ghi GHIDANH & đối chiếu CK_LOPHOC_SISO
+    API->>DB: UPDATE LOPHOC SET siso_hientai = COUNT(GHIDANH 'Đang học')
+    API->>DB: COMMIT
+    DB-->>API: Xác nhận giao dịch ACID thành công
+    API-->>UI: { ok: true, syncedToMySql: true }
+    UI-->>Staff: Cập nhật sĩ số tức thời & Xuất Phiếu ghi danh in tại quầy
+```
+*Hình 3.6: Sơ đồ tuần tự chức năng Ghi danh xếp lớp đồng bộ tuần tự với MySQL*
+
+---
+
+## 3.3. Hệ thống màn hình
+
+Hệ thống giao diện của **EngTech Learning** được thiết kế đồng bộ theo bảng màu nhận diện thương hiệu giáo dục trang nhã (`#8D8741` xanh ô-liu chủ đạo, `#659DBD` xanh dương học thuật, `#DAAD86` & `#BC986A` cam đất điểm nhấn trên nền kem sáng `#FDF8E6`), chia rõ thành hai nhóm màn hình dành cho khách hàng/người học và nhân sự nội bộ.
+
+### 3.3.1. Hệ thống màn hình người dùng / khách hàng (Khách tìm hiểu & Học viên)
+
+1. **Màn hình Trang chủ công khai & Đăng ký tư vấn (`PublicPortalPage`):**
+   * *Bố cục:* Thanh điều hướng cố định phía trên (Logo *EngTech Learning*, các mục *Khóa học*, *Lộ trình*, *Lịch khai giảng*, *Giảng viên*, *Tra cứu tư vấn*, nút *Đăng nhập*); khu vực Hero Banner hai cột gồm thông điệp giới thiệu bên trái và biểu mẫu **Đăng ký tư vấn miễn phí** nổi bật bên phải; bên dưới là lưới thẻ 02 khóa học chuẩn (*TOEIC 2 kỹ năng 450+/650+* và *Tin học Văn phòng*), bảng lịch các lớp đang ở trạng thái *Đang tuyển sinh* kèm số chỗ trống thực tế và khu vực tra cứu trạng thái phiếu tư vấn.
+   * *Chức năng chính:* Giúp Khách tìm hiểu xem học phí niêm yết, tải đề cương mẫu `.pdf`, bấm chọn nhanh *"Đăng ký tư vấn lớp này"* để tự điền khóa học vào biểu mẫu, gửi phiếu tư vấn (kiểm tra ít nhất 01 kênh liên hệ) và tự tra cứu phản hồi của trung tâm.
+
+2. **Màn hình Cổng Đăng nhập tập trung (`LoginPage`):**
+   * *Bố cục:* Thiết kế tối giản một cổng xác thực duy nhất gồm ô nhập *Email cá nhân / Tên đăng nhập*, ô *Mật khẩu* có nút ẩn/hiện ký tự, thông báo lỗi trực quan và nút quay về Trang chủ công khai (không có nút tự đăng ký tài khoản tự do nhằm tuân thủ quy trình cấp tài khoản sau khi đóng học phí).
+   * *Chức năng chính:* Gửi yêu cầu xác thực `SHA-256` về `/api/auth/login` và tự động chuyển người dùng vào đúng 1 trong 4 không gian làm việc theo `vaitro`.
+
+3. **Màn hình Không gian học tập trực tuyến của Học viên (`StudentPortalPage`):**
+   * *Bố cục:* Thanh đầu trang hiển thị tên học viên, hộp chọn chuyển đổi lớp đang theo học (dành cho học viên học song song cả TOEIC và Tin học), nút mở *Thẻ học viên / QR* và thanh cảnh báo nhắc đổi mật khẩu nếu vẫn đang dùng mật khẩu khởi tạo `123456`. Nội dung chính chia thành các tab: *Tổng quan tiến độ* (thẻ thông tin lớp, tỷ lệ chuyên cần, biểu đồ tròn tiến độ lộ trình, Điểm trung bình 2 kỹ năng), *Lộ trình học chi tiết* (cây Timeline dọc các buổi học bên trái kết hợp trình phát **Audio `.mp3` trực tiếp**, danh sách tệp tài liệu tải về và khung **Nộp bài tập trực tuyến** bên phải) và *Thông tin cá nhân & Đổi mật khẩu*.
+   * *Chức năng chính:* Giúp học viên theo dõi lịch phòng học cố định, nghe file luyện nghe TOEIC ngay trên web, tải bài thực hành Excel/Word, nộp hoặc nộp đè bài làm trước khi giảng viên chấm và xem chi tiết lời sửa bài của giảng viên.
+
+### 3.3.2. Hệ thống màn hình quản trị viên / nhân viên (Giáo vụ, Giảng viên & Quản trị viên)
+
+1. **Màn hình Không gian điều phối Học vụ của Nhân viên Giáo vụ (`ConsultationPage`, `OpenClassPage`, `EnrollmentPage`, `CatalogPage`, `ReportsPage`):**
+   * *Bố cục:* Thanh menu điều hướng nghiệp vụ bên trái chia rõ các phân mục: *Tiếp nhận & Tư vấn*, *Danh mục Đào tạo*, *Mở lớp cố định*, *Ghi danh & Xếp lớp*, *Thống kê Đào tạo*; bên phải là vùng làm việc dạng bảng dữ liệu kết hợp thẻ kiểm tra điều kiện trực quan.
+   * *Chức năng chính:*
+     * *Màn hình Tư vấn:* Lọc phiếu `Chờ liên lạc`, lưu ghi chú tư vấn Zalo/SĐT, tích xác nhận chuyển khoản học phí để tạo tài khoản Email và xếp lớp chỉ bằng 1 thao tác.
+     * *Màn hình Mở lớp cố định:* Hiển thị bảng kiểm tra trực tiếp **04 điều kiện mở lớp** (báo xanh/đỏ tức thời cho Loại phòng máy, Sức chứa, Chuyên môn giảng viên, Trùng lịch Phòng/GV) và tự động tính ngày kết thúc trừ ngày Lễ.
+     * *Màn hình Ghi danh xếp lớp:* Hỗ trợ tìm học viên theo SĐT (xử lý trường hợp anh chị em dùng chung SĐT), hiển thị hộp kiểm tra **03 điều kiện ghi danh**, cập nhật chuyển/hủy lớp, thôi học và xuất cửa sổ **In Phiếu Ghi Danh** chuẩn biểu mẫu trung tâm.
+     * *Màn hình Thống kê:* Trực quan hóa dữ liệu bằng **03 Biểu đồ Tròn SVG**, bảng tỷ lệ lấp đầy sĩ số lớp và **Ma trận đối chiếu Phòng học $\times$ Ca học** (Trống / Đang bận).
+
+2. **Màn hình Không gian giảng dạy của Giảng viên (`TeacherPortalPage`):**
+   * *Bố cục:* Kế thừa phong cách trực quan của CyberSoft LMS với thẻ thông tin tổng quan lớp phụ trách ở trên cùng (hiển thị sĩ số thực học `siso_hientai / siso_toida`, ngày khai giảng – kết thúc, lộ trình, thời khóa biểu), cụm 02 nút hành động nổi bật **Điểm Danh** (xanh lá) và **Danh sách điểm danh** (xanh dương); phía dưới là hệ thống các thanh chuyên đề dạng **Accordion** xổ xuống danh sách buổi học, nút tải lên học liệu bổ trợ ($\le 25\text{MB}$), tạo bài tập và bảng chấm điểm – nhận xét từng bài nộp của học viên.
+   * *Chức năng chính:* Giúp giảng viên điểm danh lớp 25–30 học viên trong vòng dưới 60 giây (tích sẵn *Có mặt*, khóa buổi tương lai `UTC+7`, tự cảnh báo đỏ học viên vắng $>20\%$), đăng tài liệu riêng cho lớp và chấm điểm thang `0,0 – 10,0` khóa nộp đè.
+
+3. **Màn hình Quản trị hệ thống và Cơ sở dữ liệu của Quản trị viên (`AdminDatabasePage`):**
+   * *Bố cục:* Gồm hai phân khu chính: (1) *Quản lý Tài khoản & Phân quyền 04 Vai trò* (bảng danh sách tài khoản kèm bộ lọc theo chức vụ, trạng thái, nút tạo tài khoản nhân sự, nút **Khóa / Mở khóa mềm** và nút *Reset mật khẩu 123456*); (2) * Trung tâm Giám sát & Đồng bộ 16 Bảng MySQL* (hiển thị trạng thái kết nối trực tiếp tới `127.0.0.1:3306 / engtech_learning`, số lượng bản ghi thực tế của từng bảng trong 16 bảng chuẩn 3NF, nút đồng bộ 1 chạm và xuất tệp SQL Dump).
+   * *Chức năng chính:* Đảm bảo kiểm soát tập trung toàn bộ quyền truy cập nội bộ theo cơ chế xóa mềm bảo toàn lịch sử và giám sát tính toàn vẹn dữ liệu giữa ứng dụng Web với hệ quản trị CSDL MySQL.
+

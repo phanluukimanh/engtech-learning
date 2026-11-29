@@ -126,10 +126,10 @@ export default function LoginPage({
               </div>
               <div>
                 <div className="text-base font-extrabold tracking-tight text-white">
-                  EngTech Learning
+                  MOS Learning
                 </div>
                 <div className="text-[11px] text-[#FBEEC1]/90 font-medium">
-                  Hệ thống Quản lý Đào tạo &amp; Học tập LMS
+                  Website Hỗ trợ Học tập Tin học Văn phòng Chuẩn MOS
                 </div>
               </div>
             </div>
@@ -137,36 +137,36 @@ export default function LoginPage({
             <div className="pt-1 space-y-2">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 text-[#FBEEC1] text-xs font-bold">
                 <Sparkles className="w-3.5 h-3.5" />
-                <span>Hệ thống Học tập Trực tuyến LMS</span>
+                <span>Tin học Văn phòng Chuẩn MOS</span>
               </div>
               <h2 className="text-xl font-extrabold text-white leading-snug">
-                Cổng Đăng nhập Học tập &amp; Đào tạo
+                Cổng Đăng nhập Học tập MOS Learning
               </h2>
               <p className="text-xs text-[#FBEEC1]/90 leading-relaxed">
-                Đăng nhập bằng Email cá nhân bạn đã cung cấp khi đăng ký khóa học (hoặc Tên đăng nhập) để vào lớp học của mình.
+                Đăng nhập bằng Email cá nhân hoặc Mã định danh (HVxxx, GVxxx, admin) để vào lớp thực hành MOS Word, MOS Excel, MOS PowerPoint.
               </p>
             </div>
 
             <div className="space-y-2.5 pt-1">
               <div className="text-[11px] font-extrabold uppercase tracking-wider text-[#FBEEC1]">
-                Quy trình đăng ký khóa học &amp; kích hoạt tài khoản:
+                Quy trình học tập thực hành trên hệ thống:
               </div>
               <div className="flex items-start gap-2.5 text-xs text-white/95 bg-black/15 p-2.5 rounded-xl border border-white/10">
                 <CheckCircle2 className="w-4 h-4 text-[#FBEEC1] shrink-0 mt-0.5" />
                 <span>
-                  <strong>1. Đăng ký tư vấn:</strong> Chọn khóa học trên Trang chủ, để lại SĐT/Zalo để Trung tâm liên hệ tư vấn lộ trình &amp; báo giá.
+                  <strong>1. Cấp tài khoản lớp học:</strong> Quản trị viên cấp tài khoản cho Giảng viên và Học viên rồi thêm trực tiếp vào danh sách lớp MOS.
                 </span>
               </div>
               <div className="flex items-start gap-2.5 text-xs text-white/95 bg-black/15 p-2.5 rounded-xl border border-white/10">
                 <CheckCircle2 className="w-4 h-4 text-[#FBEEC1] shrink-0 mt-0.5" />
                 <span>
-                  <strong>2. Chuyển khoản &amp; Gửi Email:</strong> Sau khi đồng ý mua khóa học và chuyển khoản học phí, bạn cung cấp <strong>Email cá nhân</strong> và thông tin để Trung tâm tạo tài khoản cho bạn.
+                  <strong>2. Tải tệp thực hành mẫu:</strong> Xem lộ trình từng buổi, nghe hướng dẫn thuật ngữ tiếng Anh (.mp3) và tải tệp mẫu .docx, .xlsx, .pptx về làm.
                 </span>
               </div>
               <div className="flex items-start gap-2.5 text-xs text-white/95 bg-black/15 p-2.5 rounded-xl border border-white/10">
                 <CheckCircle2 className="w-4 h-4 text-[#FBEEC1] shrink-0 mt-0.5" />
                 <span>
-                  <strong>3. Đăng nhập &amp; Đổi mật khẩu:</strong> Đăng nhập bằng Email của bạn kèm mật khẩu khởi tạo, sau đó tự đổi lại mật khẩu theo ý mình trong mục <em>Thông tin cá nhân</em>.
+                  <strong>3. Nộp bài &amp; Xem nhận xét:</strong> Nộp bài trực tuyến đúng hạn, xem điểm chấm (0–10), lời sửa lỗi từng Task và tỷ lệ chuyên cần.
                 </span>
               </div>
             </div>
@@ -174,29 +174,29 @@ export default function LoginPage({
 
           <div className="pt-6 mt-6 border-t border-white/15 flex items-center justify-between text-[11px] text-[#FBEEC1]/80">
             <span className="inline-flex items-center gap-1">
-              <BookOpen className="w-3.5 h-3.5" /> TOEIC Chuẩn
+              <BookOpen className="w-3.5 h-3.5" /> MOS Word
             </span>
             <span className="inline-flex items-center gap-1">
-              <ClipboardCheck className="w-3.5 h-3.5" /> Tin học MOS
+              <ClipboardCheck className="w-3.5 h-3.5" /> MOS Excel
             </span>
             <span className="inline-flex items-center gap-1">
-              <Award className="w-3.5 h-3.5" /> LMS Trực tuyến
+              <Award className="w-3.5 h-3.5" /> MOS PowerPoint
             </span>
           </div>
         </div>
 
-        {/* CỘT PHẢI (7 CỘT): FORM ĐĂNG NHẬP DUY NHẤT BẰNG EMAIL / TÊN ĐĂNG NHẬP DO TRUNG TÂM CẤP */}
+        {/* CỘT PHẢI (7 CỘT): FORM ĐĂNG NHẬP DUY NHẤT BẰNG EMAIL / TÊN ĐĂNG NHẬP */}
         <div className="lg:col-span-7 p-7 sm:p-10 flex flex-col justify-center">
           <div className="max-w-md mx-auto w-full space-y-6">
             <div className="space-y-1.5">
               <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#8D8741]">
-                Cổng Đăng nhập Hệ thống
+                Cổng Đăng nhập 03 Vai trò
               </span>
               <h3 className="text-2xl font-extrabold text-[#4a4620]">
-                Đăng nhập EngTech Learning
+                Đăng nhập MOS Learning
               </h3>
               <p className="text-xs text-slate-500">
-                Nhập <strong>Email</strong> hoặc <strong>Tên đăng nhập</strong> và mật khẩu của bạn để truy cập hệ thống.
+                Nhập <strong>Email</strong> hoặc <strong>Tên đăng nhập</strong> và mật khẩu để truy cập không gian của Quản trị viên, Giảng viên hoặc Học viên.
               </p>
             </div>
 
@@ -258,20 +258,33 @@ export default function LoginPage({
               </button>
             </form>
 
-            <div className="p-4 rounded-2xl bg-[#FDF8E6] border border-[#DAAD86]/70 space-y-1.5 text-xs">
+            <div className="p-4 rounded-2xl bg-[#FDF8E6] border border-[#DAAD86]/70 space-y-2 text-xs">
               <div className="font-extrabold text-[#4a4620]">
-                Bạn là học viên mới chưa có tài khoản đăng nhập?
+                Đăng nhập nhanh theo 03 Vai trò mẫu (Mật khẩu chung: 123456):
               </div>
-              <p className="text-slate-600 leading-relaxed">
-                Tài khoản Học viên chỉ được Trung tâm khởi tạo và gửi qua <strong>Email</strong> sau khi bạn đã được tư vấn và xếp vào một lớp học cụ thể.
-              </p>
-              <button
-                type="button"
-                onClick={onBackToPublic}
-                className="inline-flex items-center gap-1 font-extrabold text-[#659DBD] hover:underline pt-1 cursor-pointer"
-              >
-                Quay về Trang chủ để Đăng ký Tư vấn Khóa học →
-              </button>
+              <div className="grid grid-cols-3 gap-2 pt-1">
+                <button
+                  type="button"
+                  onClick={() => executeLogin('admin', '123456')}
+                  className="px-2.5 py-2 rounded-lg bg-[#8D8741] hover:bg-[#757033] text-white font-bold text-[11px] cursor-pointer transition"
+                >
+                  Quản trị viên
+                </button>
+                <button
+                  type="button"
+                  onClick={() => executeLogin('gv.tuan', '123456')}
+                  className="px-2.5 py-2 rounded-lg bg-[#659DBD] hover:bg-[#4f86a6] text-white font-bold text-[11px] cursor-pointer transition"
+                >
+                  Giảng viên MOS
+                </button>
+                <button
+                  type="button"
+                  onClick={() => executeLogin('minhanh.tran@gmail.com', '123456')}
+                  className="px-2.5 py-2 rounded-lg bg-[#BC986A] hover:bg-[#a68356] text-white font-bold text-[11px] cursor-pointer transition"
+                >
+                  Học viên MOS
+                </button>
+              </div>
             </div>
           </div>
         </div>

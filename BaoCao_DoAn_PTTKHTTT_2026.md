@@ -8,7 +8,7 @@
 **Đề tài:**  
 ## XÂY DỰNG HỆ THỐNG QUẢN LÝ ĐÀO TẠO VÀ HỖ TRỢ HỌC TẬP CHO TRUNG TÂM NGOẠI NGỮ VÀ TIN HỌC VĂN PHÒNG
 
-* **Giảng viên hướng dẫn:** Cô Nguyễn Thị Thanh Xuân
+* **Giảng viên hướng dẫn:** Thạc sĩ Trịnh Thanh Duy
 * **Nhóm thực hiện:** EngTech Learning
 * **Sinh viên thực hiện:**
   1. Trần Ngọc Minh Anh – MSSV: HV001

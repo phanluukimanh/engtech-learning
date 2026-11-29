@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1980" viewBox="0 0 1600 1980">
+  <rect width="1600" height="1980" fill="#F4F1EA"/>
+
+  <!-- HEADER TITLE -->
+  <text x="60" y="55" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="bold" fill="#3B3719">
+    FIGMA UI FRAMES – WEBSITE HỖ TRỢ HỌC TẬP TIN HỌC VĂN PHÒNG CHUẨN MOS (03 VAI TRÒ)
+  </text>
+  <text x="60" y="85" font-family="Inter, Arial, sans-serif" font-size="15" fill="#6B6640">
+    Sinh viên thực hiện: Phan Lưu Kim Anh (DH52300071) | GVHD: Thạc sĩ Trịnh Thanh Duy | Kéo thả trực tiếp tệp SVG này vào Figma để chỉnh sửa từng Layer
+  </text>
+
+  <!-- ====================================================================== -->
+  <!-- FRAME 1: CỔNG ĐĂNG NHẬP & QUẢN TRỊ VIÊN (Y = 110..670)                  -->
+  <!-- ====================================================================== -->
+  <g id="Frame_1_Login_And_Admin" transform="translate(60, 115)">
+    <rect width="1480" height="540" rx="16" fill="#FDF8E6" stroke="#D5CCA8" stroke-width="2"/>
+    <rect width="1480" height="54" rx="16" fill="#8D8741"/>
+    <text x="24" y="34" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">
+      FRAME 1: CỔNG ĐĂNG NHẬP TẬP TRUNG (SHA-256) &amp; MÀN HÌNH QUẢN TRỊ VIÊN (QUAN_TRI)
+    </text>
+
+    <!-- Left Card: Login Box -->
+    <g id="Login_Card" transform="translate(30, 80)">
+      <rect width="410" height="430" rx="14" fill="#FFFFFF" stroke="#E2DAC0" stroke-width="1.5"/>
+      <rect x="24" y="24" width="44" height="44" rx="10" fill="#8D8741"/>
+      <text x="35" y="53" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">MOS</text>
+      <text x="82" y="44" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="bold" fill="#3B3719">Cổng Đăng Nhập Học Tập MOS</text>
+      <text x="82" y="64" font-family="Inter, Arial, sans-serif" font-size="12" fill="#7C7752">Word 2019/365 • Excel 2019/365 • PowerPoint</text>
+
+      <text x="24" y="110" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#4A4620">Email cá nhân hoặc Mã định danh (HVxxx / GVxxx)</text>
+      <rect x="24" y="120" width="362" height="42" rx="8" fill="#FAF7EE" stroke="#CFC6A4"/>
+      <text x="38" y="146" font-family="Inter, Arial, sans-serif" font-size="13" fill="#5C5838">minhanh.tran@gmail.com</text>
+
+      <text x="24" y="192" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#4A4620">Mật khẩu (Mã hóa SHA-256)</text>
+      <rect x="24" y="202" width="362" height="42" rx="8" fill="#FAF7EE" stroke="#CFC6A4"/>
+      <text x="38" y="228" font-family="Inter, Arial, sans-serif" font-size="13" fill="#5C5838">••••••••</text>
+
+      <rect x="24" y="270" width="362" height="44" rx="8" fill="#8D8741"/>
+      <text x="128" y="297" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">Đăng Nhập Hệ Thống →</text>
+
+      <rect x="24" y="334" width="362" height="72" rx="8" fill="#F6F0D8" stroke="#E2D8B5"/>
+      <text x="36" y="356" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6B6430">Quy tắc BR02 – Phân luồng tự động RBAC:</text>
+      <text x="36" y="375" font-family="Inter, Arial, sans-serif" font-size="11" fill="#6B6430">• Tự động nhận diện QUAN_TRI / GIANG_VIEN / HOC_VIEN</text>
+      <text x="36" y="393" font-family="Inter, Arial, sans-serif" font-size="11" fill="#6B6430">• Bắt buộc HV có lớp trong GHIDANH &amp; nhắc đổi MK lần đầu</text>
+    </g>
+
+    <!-- Right Card: Admin Management -->
+    <g id="Admin_Workspace" transform="translate(465, 80)">
+      <rect width="985" height="430" rx="14" fill="#FFFFFF" stroke="#E2DAC0" stroke-width="1.5"/>
+      <text x="24" y="34" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="bold" fill="#3B3719">
+        KHÔNG GIAN QUẢN TRỊ VIÊN: QUẢN LÝ 03 MÔN HỌC MOS, LỚP HỌC &amp; TÀI KHOẢN (10 BẢNG 3NF)
+      </text>
+
+      <!-- 3 MOS Course Cards -->
+      <rect x="24" y="52" width="300" height="92" rx="10" fill="#F2F7FA" stroke="#659DBD"/>
+      <text x="38" y="76" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold" fill="#23526E">MOS-WORD | MOS Word 2019/365</text>
+      <text x="38" y="98" font-family="Inter, Arial, sans-serif" font-size="12" fill="#476C82">06 Buổi chuẩn • Styles, Tables, Mail Merge</text>
+      <text x="38" y="122" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1F7A4C">Trạng thái: Đang mở (Soft Delete Ready)</text>
+
+      <rect x="342" y="52" width="300" height="92" rx="10" fill="#F4F8EC" stroke="#8D8741"/>
+      <text x="356" y="76" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold" fill="#4A4620">MOS-EXCEL | MOS Excel 2019/365</text>
+      <text x="356" y="98" font-family="Inter, Arial, sans-serif" font-size="12" fill="#635E32">06 Buổi chuẩn • SUMIFS, VLOOKUP, INDEX</text>
+      <text x="356" y="122" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1F7A4C">Trạng thái: Đang mở (Soft Delete Ready)</text>
+
+      <rect x="660" y="52" width="300" height="92" rx="10" fill="#FCF5EE" stroke="#DAAD86"/>
+      <text x="674" y="76" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7D4E24">MOS-PPT | MOS PowerPoint 365</text>
+      <text x="674" y="98" font-family="Inter, Arial, sans-serif" font-size="12" fill="#8C623E">06 Buổi chuẩn • Slide Master, SmartArt</text>
+      <text x="674" y="122" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1F7A4C">Trạng thái: Đang mở (Soft Delete Ready)</text>
+
+      <!-- Class & Account Table -->
+      <text x="24" y="176" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold" fill="#3B3719">
+        Bảng Quản lý Lớp học MOS &amp; Xếp Học viên vào Lớp (FR1.2 - BR03: Kiểm tra sĩ số &lt; 25 &amp; Chống trùng HV)
+      </text>
+      <rect x="24" y="190" width="936" height="36" rx="6" fill="#EFEAD6"/>
+      <text x="38" y="213" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4A4620">Mã Lớp</text>
+      <text x="160" y="213" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4A4620">Tên Lớp Thực Hành MOS</text>
+      <text x="450" y="213" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4A4620">Giảng viên Phụ trách</text>
+      <text x="650" y="213" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4A4620">Sĩ số</text>
+      <text x="740" y="213" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4A4620">Thao tác Quản trị</text>
+
+      <rect x="24" y="232" width="936" height="44" rx="6" fill="#FAF8F0" stroke="#E5DEC6"/>
+      <text x="38" y="259" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3B3719">LOP-EXCEL-01</text>
+      <text x="160" y="259" font-family="Inter, Arial, sans-serif" font-size="12" fill="#3B3719">Lớp Thực hành MOS Excel 2019/365 - Khóa 01</text>
+      <text x="450" y="259" font-family="Inter, Arial, sans-serif" font-size="12" fill="#3B3719">ThS. Trần Minh Tuấn (GV001)</text>
+      <text x="650" y="259" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1F7A4C">3 / 25 HV</text>
+      <rect x="740" y="241" width="105" height="26" rx="5" fill="#659DBD"/>
+      <text x="752" y="258" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">+ Xếp Học viên</text>
+      <rect x="854" y="241" width="95" height="26" rx="5" fill="#BC986A"/>
+      <text x="866" y="258" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Khóa mềm</text>
+
+      <rect x="24" y="284" width="936" height="44" rx="6" fill="#FAF8F0" stroke="#E5DEC6"/>
+      <text x="38" y="311" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3B3719">LOP-WORD-01</text>
+      <text x="160" y="311" font-family="Inter, Arial, sans-serif" font-size="12" fill="#3B3719">Lớp Thực hành MOS Word 2019/365 - Khóa 01</text>
+      <text x="450" y="311" font-family="Inter, Arial, sans-serif" font-size="12" fill="#3B3719">Cô Lê Thị Thanh Thảo (GV002)</text>
+      <text x="650" y="311" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1F7A4C">2 / 25 HV</text>
+      <rect x="740" y="293" width="105" height="26" rx="5" fill="#659DBD"/>
+      <text x="752" y="310" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">+ Xếp Học viên</text>
+      <rect x="854" y="293" width="95" height="26" rx="5" fill="#BC986A"/>
+      <text x="866" y="310" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Khóa mềm</text>
+
+      <!-- Account quick summary bar -->
+      <rect x="24" y="346" width="936" height="62" rx="8" fill="#F2EFE4" stroke="#DCD4B8"/>
+      <text x="38" y="371" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#3B3719">
+        Quản trị Phân quyền Tài khoản (FR1.3) &amp; Đồng bộ 10 Bảng CSDL MySQL (web_hotro_hoctap_mos):
+      </text>
+      <text x="38" y="393" font-family="Inter, Arial, sans-serif" font-size="12" fill="#5C5838">
+        • Tự động cấp tài khoản NGUOIDUNG (SHA-256) khi thêm HOCVIEN/GIANGVIEN • Hỗ trợ Khóa mềm (Đã khóa) &amp; Reset mật khẩu 123456
+      </text>
+    </g>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- FRAME 2: KHÔNG GIAN GIẢNG VIÊN MOS (Y = 685..1305)                     -->
+  <!-- ====================================================================== -->
+  <g id="Frame_2_Teacher_Portal" transform="translate(60, 685)">
+    <rect width="1480" height="600" rx="16" fill="#FDF8E6" stroke="#D5CCA8" stroke-width="2"/>
+    <rect width="1480" height="54" rx="16" fill="#659DBD"/>
+    <text x="24" y="34" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">
+      FRAME 2: KHÔNG GIAN GIẢNG VIÊN (GIANG_VIEN) – ĐIỂM DANH BUỔI HỌC, HỌC LIỆU OFFICE &amp; CHẤM BÀI MOS
+    </text>
+
+    <!-- Class Header Banner -->
+    <rect x="30" y="74" width="1420" height="96" rx="12" fill="#FFFFFF" stroke="#D8D0B5" stroke-width="1.5"/>
+    <text x="54" y="106" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="bold" fill="#3B3719">
+      Lớp Thực hành MOS Excel 2019/365 - Khóa 01 (Mã lớp: LOP-EXCEL-01)
+    </text>
+    <text x="54" y="132" font-family="Inter, Arial, sans-serif" font-size="13" fill="#66613E">
+      Giảng viên: ThS. Trần Minh Tuấn (MOS Master) • Lịch học: Tối Thứ 2-4-6 (18:00 - 19:30) - Phòng Máy Lab 201 • Sĩ số đang học: 3/25 Học viên
+    </text>
+    <text x="54" y="154" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1F7A4C">
+      ✓ Chuẩn giờ máy chủ UTC+7: Chỉ mở điểm danh buổi học &lt;= ngày hiện tại (Mặc định tích sẵn Có mặt &lt;= 60s)
+    </text>
+
+    <rect x="1080" y="96" width="160" height="44" rx="8" fill="#2E8B57"/>
+    <text x="1116" y="123" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">✓ Điểm Danh</text>
+    <rect x="1256" y="96" width="170" height="44" rx="8" fill="#659DBD"/>
+    <text x="1276" y="123" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">DS Điểm danh (&gt;20%)</text>
+
+    <!-- Accordion Sessions & Grading -->
+    <rect x="30" y="186" width="1420" height="390" rx="12" fill="#FFFFFF" stroke="#D8D0B5" stroke-width="1.5"/>
+    <rect x="50" y="206" width="1380" height="42" rx="8" fill="#F3EED9"/>
+    <text x="70" y="232" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold" fill="#4A4620">
+      ▼ Buổi 3 (09/10/2026): Nhóm hàm Tra cứu VLOOKUP, INDEX - MATCH &amp; Xử lý bảng hóa đơn chuẩn MOS Excel [Đã điểm danh: 3/3 Có mặt]
+    </text>
+
+    <!-- Left sub-panel: Lesson Materials -->
+    <rect x="50" y="262" width="660" height="294" rx="10" fill="#FAF8F0" stroke="#E2DAC0"/>
+    <text x="70" y="290" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold" fill="#3B3719">
+      1. Kho Học liệu &amp; Tập tin thực hành gốc của Buổi 3 (TAILIEU_BAIHOC &lt;= 25MB)
+    </text>
+    <rect x="520" y="270" width="170" height="30" rx="6" fill="#8D8741"/>
+    <text x="536" y="290" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">+ Đăng tệp thực hành</text>
+
+    <rect x="70" y="312" width="620" height="58" rx="8" fill="#FFFFFF" stroke="#DFD7BE"/>
+    <text x="88" y="336" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#23526E">[XLSX] DuLieu_ThucHanh_BangGia_Va_HoaDon.xlsx</text>
+    <text x="88" y="356" font-family="Inter, Arial, sans-serif" font-size="12" fill="#6E6945">Tập tin bảng tính mẫu chưa điền công thức để học viên thực hành 4 Task</text>
+
+    <rect x="70" y="382" width="620" height="58" rx="8" fill="#FFFFFF" stroke="#DFD7BE"/>
+    <text x="88" y="406" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7D4E24">[PPTX] Slide_HuongDan_VLOOKUP_INDEX_MATCH.pptx</text>
+    <text x="88" y="426" font-family="Inter, Arial, sans-serif" font-size="12" fill="#6E6945">Slide bài giảng cú pháp hàm tra cứu và cố định địa chỉ tuyệt đối ($A$2:$D$20)</text>
+
+    <rect x="70" y="452" width="620" height="58" rx="8" fill="#FFFFFF" stroke="#DFD7BE"/>
+    <text x="88" y="476" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#4A4620">[MP3] Audio_HuongDan_ThuatNgu_MOS_Excel.mp3</text>
+    <text x="88" y="496" font-family="Inter, Arial, sans-serif" font-size="12" fill="#6E6945">Giải thích thuật ngữ tiếng Anh trên Ribbon Excel (Lookup &amp; Reference, Print Titles)</text>
+
+    <!-- Right sub-panel: Assignment & Grading -->
+    <rect x="730" y="262" width="700" height="294" rx="10" fill="#FAF8F0" stroke="#E2DAC0"/>
+    <text x="750" y="290" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold" fill="#3B3719">
+      2. Giao Bài tập Project MOS &amp; Chấm điểm – Nhận xét theo Task (BAITAP &amp; BAINOP_HV)
+    </text>
+    <text x="750" y="314" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#659DBD">
+      Đề bài: Project 3 – Thực hành Hàm VLOOKUP, INDEX-MATCH (Hạn nộp: 15/10/2026 23:59)
+    </text>
+
+    <rect x="750" y="330" width="660" height="206" rx="8" fill="#FFFFFF" stroke="#DFD7BE"/>
+    <text x="770" y="356" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#3B3719">
+      Học viên: Trần Ngọc Minh Anh (HV001) • Tệp nộp: TranNgocMinhAnh_BT_THVP01_03_VLOOKUP.xlsx
+    </text>
+    <rect x="770" y="368" width="110" height="24" rx="5" fill="#E3F5EC"/>
+    <text x="782" y="384" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1F7A4C">Đúng hạn • Đã chấm</text>
+
+    <text x="770" y="416" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#4A4620">Điểm chấm (0.0 - 10.0):</text>
+    <rect x="935" y="396" width="90" height="32" rx="6" fill="#FAF7EE" stroke="#8D8741"/>
+    <text x="962" y="417" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold" fill="#3B3719">9.5 / 10</text>
+
+    <text x="770" y="448" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4A4620">Nhận xét sửa bài chi tiết của Giảng viên (nhanxet_gv):</text>
+    <rect x="770" y="458" width="620" height="62" rx="6" fill="#FAF7EE" stroke="#D8D0B5"/>
+    <text x="784" y="480" font-family="Inter, Arial, sans-serif" font-size="12" fill="#3B3719">
+      Hoàn thành xuất sắc cả 4 Task chuẩn MOS Excel. Công thức VLOOKUP và INDEX/MATCH dùng địa chỉ tuyệt đối
+    </text>
+    <text x="784" y="500" font-family="Inter, Arial, sans-serif" font-size="12" fill="#3B3719">
+      ($A$2:$D$20) rất chính xác; hệ thống đã tự động khóa quyền nộp đè sau khi lưu điểm (BR06).
+    </text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- FRAME 3: KHÔNG GIAN HỌC VIÊN MOS (Y = 1320..1940)                      -->
+  <!-- ====================================================================== -->
+  <g id="Frame_3_Student_Portal" transform="translate(60, 1320)">
+    <rect width="1480" height="610" rx="16" fill="#FDF8E6" stroke="#D5CCA8" stroke-width="2"/>
+    <rect width="1480" height="54" rx="16" fill="#BC986A"/>
+    <text x="24" y="34" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">
+      FRAME 3: KHÔNG GIAN HỌC VIÊN (HOC_VIEN) – TIMELINE BUỔI HỌC, TẢI FILE MẪU OFFICE &amp; NỘP BÀI TRỰC TUYẾN
+    </text>
+
+    <!-- Top Reminder & Progress Bar -->
+    <rect x="30" y="72" width="1420" height="74" rx="10" fill="#FFFFFF" stroke="#E2DAC0" stroke-width="1.5"/>
+    <text x="54" y="100" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="bold" fill="#3B3719">
+      Học viên: Trần Ngọc Minh Anh (Mã HV: HV001) • Lớp đang chọn: LOP-EXCEL-01 (MOS Excel 2019/365)
+    </text>
+    <text x="54" y="126" font-family="Inter, Arial, sans-serif" font-size="13" fill="#1F7A4C" font-weight="bold">
+      Chuyên cần: 100% (3/3 buổi Có mặt - Không vi phạm ngưỡng 20%)  |  Điểm trung bình thực hành MOS: 9.5 / 10
+    </text>
+    <rect x="1190" y="88" width="235" height="40" rx="8" fill="#DAAD86"/>
+    <text x="1215" y="113" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#3B3719">Chuyển lớp: LOP-WORD-01 ▼</text>
+
+    <!-- Left Column: Vertical Lesson Timeline -->
+    <rect x="30" y="162" width="410" height="420" rx="12" fill="#FFFFFF" stroke="#E2DAC0" stroke-width="1.5"/>
+    <text x="54" y="194" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="bold" fill="#3B3719">
+      LỘ TRÌNH BUỔI HỌC (TIMELINE DỌC)
+    </text>
+
+    <rect x="50" y="214" width="370" height="86" rx="8" fill="#F7F4E8" stroke="#DED6B8"/>
+    <text x="68" y="240" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#4A4620">Buổi 1 • 05/10/2026 [✓ Có mặt]</text>
+    <text x="68" y="262" font-family="Inter, Arial, sans-serif" font-size="12" fill="#6E6945">Quản lý Worksheets, Freeze Panes &amp; Tables</text>
+    <text x="68" y="282" font-family="Inter, Arial, sans-serif" font-size="11" fill="#1F7A4C">Đã hoàn thành học liệu</text>
+
+    <rect x="50" y="314" width="370" height="86" rx="8" fill="#F7F4E8" stroke="#DED6B8"/>
+    <text x="68" y="340" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#4A4620">Buổi 2 • 07/10/2026 [✓ Có mặt]</text>
+    <text x="68" y="362" font-family="Inter, Arial, sans-serif" font-size="12" fill="#6E6945">Conditional Formatting &amp; SUMIFS / COUNTIFS</text>
+    <text x="68" y="382" font-family="Inter, Arial, sans-serif" font-size="11" fill="#1F7A4C">Đã hoàn thành học liệu</text>
+
+    <rect x="50" y="414" width="370" height="96" rx="8" fill="#EEF5F9" stroke="#659DBD" stroke-width="2"/>
+    <text x="68" y="440" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#23526E">▶ Buổi 3 • 09/10/2026 [Đang chọn]</text>
+    <text x="68" y="462" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3B3719">Hàm VLOOKUP, INDEX-MATCH &amp; Bảng hóa đơn</text>
+    <text x="68" y="486" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1F7A4C">03 Học liệu • 01 Project thực hành (Đã chấm: 9.5)</text>
+
+    <!-- Right Column: Lesson Detail, Starter Files, Audio Player & Submission Box -->
+    <rect x="460" y="162" width="990" height="420" rx="12" fill="#FFFFFF" stroke="#E2DAC0" stroke-width="1.5"/>
+    <text x="488" y="196" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="bold" fill="#3B3719">
+      CHI TIẾT BUỔI 3: NHÓM HÀM TRA CỨU VLOOKUP, INDEX - MATCH TRONG ĐỀ THI MOS EXCEL
+    </text>
+
+    <!-- Audio Player Bar -->
+    <rect x="488" y="214" width="934" height="58" rx="8" fill="#F6F2E2" stroke="#DCD3B2"/>
+    <text x="508" y="238" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#4A4620">
+      🎧 Nghe trực tiếp Audio giải thích thuật ngữ giao diện Excel tiếng Anh: Audio_HuongDan_ThuatNgu_MOS_Excel.mp3
+    </text>
+    <rect x="508" y="246" width="340" height="14" rx="7" fill="#8D8741"/>
+
+    <!-- Starter Files Download -->
+    <text x="488" y="300" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold" fill="#3B3719">
+      Tập tin thực hành gốc tải về máy (Starter Files):
+    </text>
+    <rect x="488" y="312" width="450" height="52" rx="8" fill="#F2F7FA" stroke="#659DBD"/>
+    <text x="506" y="343" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#23526E">
+      ⬇ Tải DuLieu_ThucHanh_BangGia_Va_HoaDon.xlsx
+    </text>
+    <rect x="962" y="312" width="460" height="52" rx="8" fill="#FCF5EE" stroke="#DAAD86"/>
+    <text x="980" y="343" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7D4E24">
+      ⬇ Tải Slide_HuongDan_VLOOKUP_INDEX_MATCH.pptx
+    </text>
+
+    <!-- Online Assignment Submission & Teacher Feedback -->
+    <rect x="488" y="382" width="934" height="178" rx="10" fill="#FAF8F0" stroke="#D8D0B5"/>
+    <text x="510" y="410" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold" fill="#3B3719">
+      Khu vực Nộp Bài tập Thực hành Trực tuyến (FR3.2 - Giới hạn &lt;= 10MB, định dạng .docx / .xlsx / .pptx / .pdf)
+    </text>
+    <text x="510" y="434" font-family="Inter, Arial, sans-serif" font-size="12" fill="#5C5838">
+      Bài đã nộp: TranNgocMinhAnh_BT_THVP01_03_VLOOKUP.xlsx • Thời điểm nộp: 12/10/2026 21:15 (Đúng hạn)
+    </text>
+    <rect x="510" y="448" width="240" height="32" rx="6" fill="#D5D0C0"/>
+    <text x="528" y="469" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6E6A58">
+      🔒 Đã khóa nộp đè (Đã chấm điểm)
+    </text>
+
+    <rect x="510" y="490" width="890" height="54" rx="6" fill="#EBF7F0" stroke="#8AC7A4"/>
+    <text x="526" y="512" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1F7A4C">
+      ★ Kết quả chấm của Giảng viên: 9.5 / 10 điểm
+    </text>
+    <text x="526" y="532" font-family="Inter, Arial, sans-serif" font-size="12" fill="#2A5C40">
+      Lời sửa bài: Hoàn thành xuất sắc cả 4 Task chuẩn MOS Excel. Công thức VLOOKUP và INDEX/MATCH dùng địa chỉ tuyệt đối ($A$2:$D$20) rất chính xác.
+    </text>
+  </g>
+</svg>

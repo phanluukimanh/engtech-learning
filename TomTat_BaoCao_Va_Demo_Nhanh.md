@@ -2,7 +2,7 @@
 
 **Đề tài:** Xây dựng Hệ thống Quản lý Đào tạo và Hỗ trợ Học tập cho Trung tâm Ngoại ngữ và Tin học Văn phòng (**EngTech Learning**)  
 **Sinh viên thực hiện:** Phan Lưu Kim Anh  
-**Giảng viên hướng dẫn:** Cô Nguyễn Thị Thanh Xuân  
+**Giảng viên hướng dẫn:** Thạc sĩ Trịnh Thanh Duy  
 
 ---
 

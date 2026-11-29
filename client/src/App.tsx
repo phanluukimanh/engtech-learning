@@ -80,7 +80,7 @@ export default function App() {
   } = useDatabaseStore();
 
   const [viewMode, setViewMode] = useState<ViewMode>(
-    session ? 'WORKSPACE' : 'PUBLIC_WEB',
+    session ? 'WORKSPACE' : 'LOGIN_PAGE',
   );
   const [loginMode, setLoginMode] = useState<'LOGIN' | 'REGISTER'>('LOGIN');
   const [pendingEnrollMalop, setPendingEnrollMalop] = useState<string | null>(null);
@@ -164,7 +164,7 @@ export default function App() {
 
   const handleLogout = () => {
     setAuthSession(null);
-    setViewMode('PUBLIC_WEB');
+    setViewMode('LOGIN_PAGE');
     showTempBanner('Đã đăng xuất khỏi hệ thống.');
   };
 
@@ -382,28 +382,35 @@ export default function App() {
       {
         key: 'ADMIN_REPORTS' as WorkspaceMenuKey,
         category: 'Tổng quan & Báo cáo',
-        label: '1. Dashboard & Thống kê Đào tạo',
+        label: '1. Thống kê Sĩ số & Kết quả Lớp MOS',
         icon: BarChart3,
-        badge: pendingConsultationsCount,
+        badge: 0,
       },
       {
         key: 'ADMIN_USERS' as WorkspaceMenuKey,
         category: 'Phân quyền Hệ thống',
-        label: '2. Quản lý Tài khoản 04 Chức vụ',
+        label: '2. Quản lý Tài khoản 03 Vai trò',
         icon: ShieldCheck,
         badge: 0,
       },
       {
         key: 'ADMIN_CATALOG' as WorkspaceMenuKey,
-        category: 'Cấu hình Đào tạo',
-        label: '3. Quản lý Danh mục Khóa học & Phòng/Ca',
+        category: 'Cấu hình Môn học',
+        label: '3. Quản lý Môn học MOS & Bài học',
         icon: BookOpen,
+        badge: 0,
+      },
+      {
+        key: 'GVU_GHIDANH' as WorkspaceMenuKey,
+        category: 'Lớp học & Học viên',
+        label: '4. Quản lý Lớp học & Xếp Học viên',
+        icon: UserCheck,
         badge: 0,
       },
       {
         key: 'ADMIN_DB16' as WorkspaceMenuKey,
         category: 'MySQL WampServer',
-        label: '4. Quản trị 16 Bảng MySQL & phpMyAdmin',
+        label: '5. Quản trị CSDL MySQL & phpMyAdmin',
         icon: Database,
         badge: 0,
       },
@@ -444,23 +451,23 @@ export default function App() {
       <header className="bg-[#8D8741] text-white shadow-md sticky top-0 z-30">
         <div className="max-w-[1440px] mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
           <div
-            onClick={() => setViewMode('PUBLIC_WEB')}
+            onClick={() => setViewMode(session ? 'WORKSPACE' : 'LOGIN_PAGE')}
             className="flex items-center gap-3 cursor-pointer"
           >
             <div className="w-9 h-9 rounded-xl bg-[#FBEEC1] text-[#8D8741] flex items-center justify-center font-black text-base shadow-sm">
-              ET
+              MOS
             </div>
             <div>
               <div className="flex items-center gap-2">
                 <h1 className="text-base sm:text-lg font-extrabold tracking-tight text-white">
-                  EngTech Learning
+                  MOS Learning
                 </h1>
                 <span className="hidden sm:inline-block px-2 py-0.5 rounded-full bg-white/15 text-[#FBEEC1] text-[11px] font-semibold">
-                  Trung tâm Ngoại ngữ &amp; Tin học Văn phòng
+                  Tin học Văn phòng Chuẩn MOS (Word • Excel • PowerPoint)
                 </span>
               </div>
               <p className="text-[11px] text-[#FBEEC1]/85">
-                Hệ thống Quản lý Đào tạo, Tuyển sinh &amp; Hỗ trợ Học tập Trực tuyến
+                Website Hỗ trợ Học tập Tin học Văn phòng Chuẩn MOS
               </p>
             </div>
           </div>
@@ -554,12 +561,14 @@ export default function App() {
                 </button>
               )}
 
-            <button
-              onClick={() => setViewMode('PUBLIC_WEB')}
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold transition text-[#FBEEC1] hover:text-white hover:bg-white/10"
-            >
-              <Globe className="w-3.5 h-3.5" /> Trang chủ
-            </button>
+            {!session && (
+              <button
+                onClick={() => setViewMode('LOGIN_PAGE')}
+                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold transition text-[#FBEEC1] hover:text-white hover:bg-white/10"
+              >
+                <LogIn className="w-3.5 h-3.5" /> Đăng nhập
+              </button>
+            )}
 
             {session ? (
               <div className="flex items-center gap-2">
